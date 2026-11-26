@@ -34,6 +34,24 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Barra de desplazamiento personalizada */
+* { scrollbar-width: thin; scrollbar-color: #2e3542 transparent; }
+::-webkit-scrollbar { width: 10px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: #2e3542;
+  border-radius: 999px;
+  border: 2px solid var(--fondo);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--acento-oscuro); }
+::-webkit-scrollbar-corner { background: transparent; }
+
+/* En las filas horizontales: pestaña sutil que solo se acentúa al pasar el mouse */
+.row { scrollbar-width: thin; scrollbar-color: #262c37 transparent; }
+.row::-webkit-scrollbar { height: 6px; }
+.row::-webkit-scrollbar-thumb { background: #262c37; border: none; }
+.row:hover::-webkit-scrollbar-thumb { background: var(--acento-oscuro); }
+
 .topbar {
   padding: 20px 24px 8px;
   text-align: center;
