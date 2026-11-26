@@ -68,13 +68,20 @@ export function splitChunks(games, size) {
 }
 
 /**
+ * Orden alfabético compartido (normalizado) usado por el índice y el troceado.
+ */
+export function sortGames(games) {
+  return [...games].sort((a, b) =>
+    normalizeText(a.name).localeCompare(normalizeText(b.name), "es"),
+  );
+}
+
+/**
  * Índice compacto ordenado alfabético (normalizado): 
  * { g: [[appid, name, type, nsfw(0|1)], ...], img: { appid: url } }.
  */
 export function buildIndex(games) {
-  const sorted = [...games].sort((a, b) =>
-    normalizeText(a.name).localeCompare(normalizeText(b.name), "es"),
-  );
+  const sorted = sortGames(games);
   const img = {};
   const g = sorted.map((game) => {
     if (game.img) img[game.appid] = game.img;
