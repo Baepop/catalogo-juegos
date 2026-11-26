@@ -110,3 +110,14 @@ test("countTags cuenta y ordena desc", () => {
     { t: "Indie", n: 1 },
   ]);
 });
+
+test("normalizeGames: si un appid repetido cambia de tipo, gana el 'game'", () => {
+  const raw = [
+    { appid: "70", name: "Half-Life demo", type: "demo", tags: [], nsfw: false, dlc: {} },
+    { appid: "70", name: "Half-Life", type: "game", tags: [], nsfw: false, dlc: {} },
+  ];
+  const { games } = normalizeGames(raw);
+  assert.equal(games.length, 1);
+  assert.equal(games[0].type, "game");
+  assert.equal(games[0].name, "Half-Life");
+});

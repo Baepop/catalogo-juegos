@@ -30,6 +30,7 @@ export const estado = {
 let grid = null;
 let nombresNorm = [];  // nombres normalizados en paralelo a filas
 let ordenAleatorio = null; // barajado una vez por sesión
+let cargandoGeneros = null; // promesa del tag-index (diferido)
 const filtros = { q: "", tag: "", orden: "aleatorio", nsfw: false, instalacion: false };
 
 function formatos(n) {
@@ -92,25 +93,31 @@ function avisarNsfw() {
 
 async function init() {
   try {
-    const [manifest, index, tags, tagIndex] = await Promise.all([
+    const [manifest, index, tags] = await Promise.all([
       fetch("data/manifest.json").then((r) => r.json()),
       fetch("data/index.json").then((r) => r.json()),
       fetch("data/tags.json").then((r) => r.json()),
-      fetch("data/tag-index.json").then((r) => r.json()),
     ]);
     estado.manifest = manifest;
     estado.filas = index.g;
     estado.imgMap = index.img;
     estado.posicion = new Map(index.g.map((fila, i) => [fila[0], i]));
-    // Géneros por posición (para chips y filtro de etiquetas).
-    const tagsPorPos = new Array(index.g.length);
-    for (const [t, posiciones] of Object.entries(tagIndex)) {
-      for (const p of posiciones) (tagsPorPos[p] ??= []).push(t);
-    }
-    estado.tagsPorPos = tagsPorPos;
     // Orden aleatorio por sesión (se baraja una vez).
     ordenAleatorio = barajar(index.g.length);
     nombresNorm = index.g.map((fila) => normalizeText(fila[1]));
+    // Géneros por posición, en diferido: el póster manda en el primer pintado
+    // (móvil); los chips llegan un momento después.
+    cargandoGeneros = fetch("data/tag-index.json")
+      .then((r) => r.json())
+      .then((tagIndex) => {
+        const tagsPorPos = new Array(index.g.length);
+        for (const [t, posiciones] of Object.entries(tagIndex)) {
+          for (const p of posiciones) (tagsPorPos[p] ??= []).push(t);
+        }
+        estado.tagsPorPos = tagsPorPos;
+        if (grid) aplicar(); // re-pinta con chips de género
+      })
+      .catch((err) => console.warn("índice de géneros no disponible:", err.message));
 
     const vacioTag = document.createElement("option");
     vacioTag.value = "";
@@ -133,9 +140,9 @@ async function init() {
   grid = createGrid($grilla, {
     imgMap: estado.imgMap,
     isFlagged: (appid) => estado.installRequired.has(appid),
-    generos: (appid) => estado.tagsPorPos[estado.posicion.get(appid)] ?? [],
+    generos: (appid) => estado.tagsPorPos?.[estado.posicion.get(appid)] ?? [],
   });
-  grid.setItems(estado.filas);
+  aplicar(); // primer render YA en orden aleatorio (I-2)
 
   // Controles visibles ahora que están cableados.
   $tag.hidden = false;
@@ -150,8 +157,9 @@ async function init() {
 
   $orden.addEventListener("change", () => { filtros.orden = $orden.value; aplicar(); });
 
-  $tag.addEventListener("change", () => {
+  $tag.addEventListener("change", async () => {
     filtros.tag = $tag.value;
+    if (filtros.tag) await cargandoGeneros; // el filtro necesita el índice de géneros
     aplicar();
   });
 

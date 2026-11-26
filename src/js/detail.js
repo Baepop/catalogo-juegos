@@ -1,21 +1,12 @@
 // Ficha de detalle en modal. Carga el trozo que contiene el juego bajo demanda.
 import { headerUrl, PLACEHOLDER_IMG, standardUrl } from "./steam.js";
+import { crearCargadorTrozos } from "./chunk-cache.js";
 
 const $modal = document.getElementById("modal");
 const $contenido = document.getElementById("modal-contenido");
 
 let tituloAnterior = null;
-let trozosCache = new Map(); // url → Promise<datos>
-
-async function cargarTrozo(url) {
-  if (!trozosCache.has(url)) {
-    trozosCache.set(url, fetch(url).then((r) => {
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      return r.json();
-    }));
-  }
-  return trozosCache.get(url);
-}
+const cargarTrozo = crearCargadorTrozos((url) => fetch(url));
 
 function filaEtiqueta(etiqueta, valor) {
   const p = document.createElement("p");

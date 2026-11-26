@@ -21,7 +21,8 @@ async function construir(request) {
   ]);
   const steam = steamRes.status === "fulfilled" ? steamRes.value : null;
   const spy = spyRes.status === "fulfilled" ? spyRes.value : null;
-  let ids = collectIds(steam, spy);
+  // Pool amplio (60): con más candidatos, más intersecciones con el catálogo.
+  let ids = collectIds(steam, spy, 60);
 
   if (!ids.length) {
     try {

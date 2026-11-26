@@ -24,15 +24,24 @@ export function normalizeText(s) {
 export function normalizeGames(raw) {
   const games = [];
   const warnings = [];
-  const seen = new Set();
+  // Dedupe con preferencia "game": si un appid aparece dos veces con tipos
+  // distintos (p. ej. demo → game en un refresco futuro), gana el juego.
+  const indicePorAppid = new Map();
 
   for (const item of raw) {
     const appid = String(item.appid);
-    if (seen.has(appid)) {
-      warnings.push(`appid duplicado omitido: ${appid} (${item.name})`);
-      continue;
+    const esGame = String(item.type ?? "").toLowerCase().trim() === "game";
+    if (indicePorAppid.has(appid)) {
+      const previo = indicePorAppid.get(appid);
+      if (previo.type === "game" || !esGame) {
+        warnings.push(`appid duplicado omitido: ${appid} (${item.name})`);
+        continue;
+      }
+      // El guardado no era game y este sí: se reemplaza.
+      games.splice(games.findIndex((g) => g.appid === appid), 1);
+      warnings.push(`appid duplicado con tipos distintos: ${appid} — gana "game" (${item.name})`);
     }
-    seen.add(appid);
+    indicePorAppid.set(appid, { type: esGame ? "game" : String(item.type ?? "").toLowerCase().trim() });
 
     const dlcRaw = item.dlc ?? {};
     const dlcEntries = Array.isArray(dlcRaw)
