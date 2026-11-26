@@ -6,7 +6,7 @@ export const CONFIG = {
 
   // URL remota de custom.json en raw.githubusercontent.com del repo de este
   // catálogo; se completa al crear el repo. Vacío = usa la copia local.
-  CUSTOM_REMOTE: "",
+  CUSTOM_REMOTE: "https://raw.githubusercontent.com/Baepop/catalogo-juegos/main/custom.json",
 
   // Respaldo por si la lectura remota falla.
   CUSTOM_LOCAL: "data/custom.json",
