@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Juegos</title>
+  <meta name="description" content="Catálogo de juegos disponibles: búsqueda instantánea, filtros por tipo y etiquetas.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="topbar__title">Catálogo de Juegos</h1>
+    <p class="topbar__count" id="contador">Cargando catálogo…</p>
+  </header>
+
+  <section class="section" id="seccion-destacados" hidden>
+    <h2 class="section__title">⭐ Destacados</h2>
+    <div class="row" id="destacados"></div>
+  </section>
+
+  <section class="section" id="seccion-mas-vendidos" hidden>
+    <h2 class="section__title">🔥 Los más vendidos</h2>
+    <div class="row" id="mas-vendidos"></div>
+  </section>
+
+  <div class="toolbar">
+    <input type="search" id="buscar" class="toolbar__search"
+           placeholder="🔍 Buscar juego por nombre o appid…" autocomplete="off">
+    <select id="filtro-tipo" class="toolbar__select" hidden></select>
+    <select id="filtro-tag" class="toolbar__select" hidden></select>
+    <select id="orden" class="toolbar__select" hidden>
+      <option value="az">Nombre A-Z</option>
+      <option value="za">Nombre Z-A</option>
+    </select>
+    <label class="toolbar__toggle" id="toggle-nsfw-wrap" hidden>
+      <input type="checkbox" id="toggle-nsfw"> NSFW
+    </label>
+    <label class="toolbar__toggle" id="toggle-instalacion-wrap" hidden>
+      <input type="checkbox" id="toggle-instalacion"> ⚙ Requiere instalación
+    </label>
+  </div>
+
+  <main>
+    <div class="grid" id="grilla"></div>
+    <p class="grid__vacio" id="sin-resultados" hidden>Sin resultados para esa búsqueda.</p>
+  </main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__fondo" data-cierra-modal></div>
+    <div class="modal__caja" role="dialog" aria-modal="true" aria-label="Ficha del juego">
+      <button class="modal__cerrar" data-cierra-modal aria-label="Cerrar">✕</button>
+      <div class="modal__contenido" id="modal-contenido"></div>
+    </div>
+  </div>
+
+  <footer class="pie">Imágenes y nombres © Valve / sus respectivos estudios · servidos desde el CDN de Steam.</footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
