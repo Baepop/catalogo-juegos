@@ -11,6 +11,7 @@ import { headerUrl, PLACEHOLDER_IMG } from "./steam.js";
 export function createGrid(container, opts = {}) {
   const batch = opts.batch ?? 60;
   const imgMap = opts.imgMap ?? {};
+  const flagged = opts.isFlagged ?? (() => false);
   const vacioEl = document.getElementById("sin-resultados");
 
   let todas = [];   // filas tras aplicar filtro
@@ -68,7 +69,13 @@ export function createGrid(container, opts = {}) {
       chipNsfw.textContent = "NSFW";
       meta.appendChild(chipNsfw);
     }
-    // (Task 6 añade aquí el chip ⚙ Requiere instalación)
+    if (flagged(appid)) {
+      const chip = document.createElement("span");
+      chip.className = "chip chip--instalacion";
+      chip.textContent = "⚙ Requiere instalación";
+      meta.append(chip);
+    }
+    // (Task 8 añade aquí nada más; flags llegan por isFlagged)
 
     cuerpo.append(nombre, meta);
     btn.append(img, cuerpo);

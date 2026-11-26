@@ -2,11 +2,13 @@
 import { createGrid } from "./grid.js";
 import { normalizeText, matches } from "./search.js";
 import { openDetail } from "./detail.js";
+import { load as cargarCustom } from "./custom.js";
+import { renderRow } from "./sections.js";
+import { CONFIG } from "./config.js";
 
 const $contador = document.getElementById("contador");
 const $grilla = document.getElementById("grilla");
 const $buscar = document.getElementById("buscar");
-const $tipo = document.getElementById("filtro-tipo");
 const $tag = document.getElementById("filtro-tag");
 const $orden = document.getElementById("orden");
 const $nsfw = document.getElementById("toggle-nsfw");
@@ -26,8 +28,9 @@ export const estado = {
 
 let grid = null;
 let nombresNorm = [];  // nombres normalizados en paralelo a filas
+let ordenAleatorio = null; // barajado una vez por sesión
 let tagsPos = null;    // Map tag → Set(posiciones), carga diferida
-const filtros = { q: "", tipo: "", tag: "", orden: "az", nsfw: false, instalacion: false };
+const filtros = { q: "", tag: "", orden: "aleatorio", nsfw: false, instalacion: false };
 
 function formatos(n) {
   return n.toLocaleString("es-ES");
@@ -36,9 +39,8 @@ function formatos(n) {
 function construirFiltro() {
   const q = normalizeText(filtros.q);
   return (fila, pos) => {
-    const [appid, , type, nsfw] = fila;
+    const [appid, , , nsfw] = fila;
     if (!matches(nombresNorm[pos], appid, q)) return false;
-    if (filtros.tipo && type !== filtros.tipo) return false;
     if (filtros.tag && !tagsPos?.get(filtros.tag)?.has(pos)) return false;
     if (!filtros.nsfw && nsfw) return false;
     if (filtros.instalacion && !estado.installRequired.has(appid)) return false;
@@ -46,14 +48,29 @@ function construirFiltro() {
   };
 }
 
+/** Fisher-Yates sobre las posiciones del índice; una vez por sesión. */
+function barajar(n) {
+  const idx = Array.from({ length: n }, (_, i) => i);
+  for (let i = n - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [idx[i], idx[j]] = [idx[j], idx[i]];
+  }
+  return idx;
+}
+
 function aplicar() {
   if (!grid) return;
   const filtro = construirFiltro();
-  const filas = estado.filas.filter((fila, pos) => filtro(fila, pos));
+  let posiciones;
+  if (filtros.orden === "az") posiciones = estado.filas.keys();
+  else if (filtros.orden === "za") posiciones = [...estado.filas.keys()].reverse();
+  else posiciones = ordenAleatorio;
+  const filas = [...posiciones]
+    .filter((pos) => filtro(estado.filas[pos], pos))
+    .map((pos) => estado.filas[pos]);
   // Coincidencia exacta de appid primero (buscar "620" debe mostrar Portal 2 arriba).
   const q = normalizeText(filtros.q);
   if (q) filas.sort((a, b) => (a[0] === q ? 0 : 1) - (b[0] === q ? 0 : 1));
-  if (filtros.orden === "za") filas.reverse();
   grid.setItems(filas);
 }
 
@@ -90,25 +107,14 @@ async function init() {
     estado.filas = index.g;
     estado.imgMap = index.img;
     estado.posicion = new Map(index.g.map((fila, i) => [fila[0], i]));
+    // Orden aleatorio por sesión (se baraja una vez).
+    ordenAleatorio = barajar(index.g.length);
     nombresNorm = index.g.map((fila) => normalizeText(fila[1]));
 
-    // Toolbar de tipos: valores reales del catálogo, ordenados por frecuencia.
-    const vacioTipo = document.createElement("option");
-    vacioTipo.value = "";
-    vacioTipo.textContent = "Todos los tipos";
-    $tipo.append(vacioTipo);
     const vacioTag = document.createElement("option");
     vacioTag.value = "";
     vacioTag.textContent = "Todas las etiquetas";
     $tag.append(vacioTag);
-    const tipos = new Map();
-    for (const fila of index.g) tipos.set(fila[2], (tipos.get(fila[2]) ?? 0) + 1);
-    for (const [t, n] of [...tipos.entries()].sort((a, b) => b[1] - a[1])) {
-      const opt = document.createElement("option");
-      opt.value = t;
-      opt.textContent = `${t} (${formatos(n)})`;
-      $tipo.append(opt);
-    }
     for (const { t, n } of tags) {
       const opt = document.createElement("option");
       opt.value = t;
@@ -123,11 +129,13 @@ async function init() {
     return;
   }
 
-  grid = createGrid($grilla, { imgMap: estado.imgMap });
+  grid = createGrid($grilla, {
+    imgMap: estado.imgMap,
+    isFlagged: (appid) => estado.installRequired.has(appid),
+  });
   grid.setItems(estado.filas);
 
   // Controles visibles ahora que están cableados.
-  $tipo.hidden = false;
   $tag.hidden = false;
   $orden.hidden = false;
   $nsfwWrap.hidden = false;
@@ -138,7 +146,6 @@ async function init() {
     aplicar();
   }, 120));
 
-  $tipo.addEventListener("change", () => { filtros.tipo = $tipo.value; aplicar(); });
   $orden.addEventListener("change", () => { filtros.orden = $orden.value; aplicar(); });
 
   $tag.addEventListener("change", async () => {
@@ -175,8 +182,45 @@ async function init() {
     });
   });
 
+  // custom.json (remoto → local): flags de instalación + destacados manuales.
+  const custom = await cargarCustom();
+  estado.installRequired = custom.installRequired;
+
+  // Destacados: manual > /api/featured > snapshot del build. Solo existentes.
+  let idsDestacados = custom.featured.map(String);
+  if (!idsDestacados.length) {
+    try {
+      const r = await fetch("api/featured");
+      if (r.ok) idsDestacados = ((await r.json()).ids ?? []).map(String);
+    } catch { /* sin función en dev: cae al snapshot */ }
+  }
+  if (!idsDestacados.length) {
+    try {
+      idsDestacados = (await fetch(CONFIG.FEATURED_SNAPSHOT).then((r) => r.json())).map(String);
+    } catch { idsDestacados = []; }
+  }
+  const enCatalogo = idsDestacados.filter((id) => estado.posicion.has(id));
+  for (const id of idsDestacados) {
+    if (!estado.posicion.has(id)) console.warn(`destacados: appid ${id} no está en el catálogo; omitido`);
+  }
+  estado.featured = enCatalogo.slice(0, 15).map(Number);
+  renderRow(document.getElementById("destacados"), estado.featured, contextoSecciones());
+
+  // Re-render: los badges ⚙ y el filtro requieren instalación ya están vivos.
+  aplicar();
+
   // Avisos NSFW tardíos (localStorage) tras el primer render.
   if (filtros.nsfw) avisarNsfw();
+}
+
+function contextoSecciones() {
+  return {
+    filas: estado.filas,
+    posicion: estado.posicion,
+    imgMap: estado.imgMap,
+    chunkSize: estado.manifest.chunkSize,
+    installRequired: estado.installRequired,
+  };
 }
 
 init();

@@ -16,7 +16,10 @@ el futuro se quiere asociar, es un cambio menor.
 ## Objetivos
 - Página pública, rápida y en español, sin login.
 - Búsqueda instantánea por nombre mientras se escribe.
-- Filtros: tipo (juego/herramienta/demo), tags, NSFW oculto por defecto.
+- **Catálogo limitado a type "game" (64.218 juegos)**: se descartan demos,
+  DLCs sueltos, música, tools y otros tipos (decisión del dueño).
+- **Orden inicial aleatorio por sesión**; opciones A-Z / Z-A disponibles.
+- Filtros: tags, NSFW oculto por defecto, "requiere instalación".
 - Sección **⭐ Destacados** automática según popularidad (API de Steam), sin
   mantenimiento; con override manual opcional.
 - Marca **⚙ Requiere instalación** por appid, editable en caliente: badge en la

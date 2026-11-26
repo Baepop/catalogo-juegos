@@ -17,7 +17,9 @@ const kb = (p) => `${(statSync(p).size / 1024).toFixed(0)} KB`;
 // 1. Normalizar catálogo
 const raw = JSON.parse(readFileSync(join(ROOT, "games.json"), "utf8"));
 const { games, warnings } = normalizeGames(raw);
-const sorted = sortGames(games);
+// Solo juegos completos (decisión del dueño): type "game" exacto.
+const juegos = games.filter((g) => g.type === "game");
+const sorted = sortGames(juegos);
 
 // 2. Generar dist/
 const DIST = join(ROOT, "dist");
@@ -29,6 +31,13 @@ mkdirSync(DATA, { recursive: true });
 const index = buildIndex(sorted);
 writeFileSync(join(DATA, "index.json"), JSON.stringify(index));
 writeFileSync(join(DATA, "tags.json"), JSON.stringify(countTags(sorted)));
+
+// 3b. Mapa tag → posiciones del índice (filtro de etiquetas en el cliente)
+const tagIndex = {};
+sorted.forEach((g, pos) => {
+  for (const t of g.tags) (tagIndex[t] ??= []).push(pos);
+});
+writeFileSync(join(DATA, "tag-index.json"), JSON.stringify(tagIndex));
 
 // 4. Trozos consecutivos del índice (posición / 1500 → games-NNNN.json)
 const CHUNK_SIZE = 1500;

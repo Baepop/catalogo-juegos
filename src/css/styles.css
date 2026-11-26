@@ -47,6 +47,7 @@ body {
   scroll-snap-type: x mandatory;
 }
 .row .card { flex: 0 0 240px; scroll-snap-align: start; }
+.row .card--big { flex: 0 0 300px; }
 
 /* Toolbar */
 .toolbar {
