@@ -3,6 +3,7 @@ import { createGrid } from "./grid.js";
 import { normalizeText, matches } from "./search.js";
 import { openDetail } from "./detail.js";
 import { load as cargarCustom } from "./custom.js";
+import { loadTop } from "./bestsellers.js";
 import { renderRow } from "./sections.js";
 import { CONFIG } from "./config.js";
 
@@ -205,6 +206,14 @@ async function init() {
   }
   estado.featured = enCatalogo.slice(0, 15).map(Number);
   renderRow(document.getElementById("destacados"), estado.featured, contextoSecciones());
+
+  // 🔥 Los más vendidos (Supabase): si no hay datos, la sección queda oculta.
+  const idsVendidos = await loadTop();
+  if (idsVendidos?.length) {
+    renderRow(document.getElementById("mas-vendidos"), idsVendidos, contextoSecciones());
+  } else {
+    document.getElementById("seccion-mas-vendidos").hidden = true;
+  }
 
   // Re-render: los badges ⚙ y el filtro requieren instalación ya están vivos.
   aplicar();
