@@ -6,7 +6,7 @@
   "private": true,
   "scripts": {
     "build": "node build/build.mjs",
-    "test": "node --test tests/",
+    "test": "node --test",
     "start": "npx -y serve dist"
   }
 }
