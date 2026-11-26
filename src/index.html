@@ -26,12 +26,11 @@
   <div class="toolbar">
     <input type="search" id="buscar" class="toolbar__search"
            placeholder="🔍 Buscar juego por nombre o appid…" autocomplete="off">
+    <div class="vista-toggle" id="vista-toggle" hidden role="group" aria-label="Modo de vista">
+      <button type="button" data-vista="cuadricula" class="activo" title="Cuadrícula" aria-label="Ver en cuadrícula">▦</button>
+      <button type="button" data-vista="lista" title="Lista" aria-label="Ver en lista">☰</button>
+    </div>
     <select id="filtro-tag" class="toolbar__select" hidden></select>
-    <select id="orden" class="toolbar__select" hidden>
-      <option value="aleatorio" selected>Aleatorio</option>
-      <option value="az">Nombre A-Z</option>
-      <option value="za">Nombre Z-A</option>
-    </select>
     <label class="toolbar__toggle" id="toggle-nsfw-wrap" hidden>
       <input type="checkbox" id="toggle-nsfw"> NSFW
     </label>

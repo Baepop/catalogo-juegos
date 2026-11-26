@@ -16,6 +16,7 @@ const $nsfw = document.getElementById("toggle-nsfw");
 const $nsfwWrap = document.getElementById("toggle-nsfw-wrap");
 const $inst = document.getElementById("toggle-instalacion");
 const $instWrap = document.getElementById("toggle-instalacion-wrap");
+const $vistaToggle = document.getElementById("vista-toggle");
 
 // Estado compartido entre módulos.
 export const estado = {
@@ -31,7 +32,7 @@ let grid = null;
 let nombresNorm = [];  // nombres normalizados en paralelo a filas
 let ordenAleatorio = null; // barajado una vez por sesión
 let cargandoGeneros = null; // promesa del tag-index (diferido)
-const filtros = { q: "", tag: "", orden: "aleatorio", nsfw: false, instalacion: false };
+const filtros = { q: "", tag: "", nsfw: false, instalacion: false };
 
 function formatos(n) {
   return n.toLocaleString("es-ES");
@@ -62,15 +63,13 @@ function barajar(n) {
 function aplicar() {
   if (!grid) return;
   const filtro = construirFiltro();
-  let posiciones;
-  if (filtros.orden === "az") posiciones = estado.filas.keys();
-  else if (filtros.orden === "za") posiciones = [...estado.filas.keys()].reverse();
-  else posiciones = ordenAleatorio;
+  // Indagando → orden aleatorio por sesión; buscando → A-Z.
+  const q = normalizeText(filtros.q);
+  const posiciones = q ? [...estado.filas.keys()] : ordenAleatorio;
   const filas = [...posiciones]
     .filter((pos) => filtro(estado.filas[pos], pos))
     .map((pos) => estado.filas[pos]);
   // Coincidencia exacta de appid primero (buscar "620" debe mostrar Portal 2 arriba).
-  const q = normalizeText(filtros.q);
   if (q) filas.sort((a, b) => (a[0] === q ? 0 : 1) - (b[0] === q ? 0 : 1));
   grid.setItems(filas);
 }
@@ -146,16 +145,26 @@ async function init() {
 
   // Controles visibles ahora que están cableados.
   $tag.hidden = false;
-  $orden.hidden = false;
   $nsfwWrap.hidden = false;
   $instWrap.hidden = false;
+  $vistaToggle.hidden = false;
 
   $buscar.addEventListener("input", debounce(() => {
     filtros.q = $buscar.value;
     aplicar();
   }, 120));
 
-  $orden.addEventListener("change", () => { filtros.orden = $orden.value; aplicar(); });
+  // Cuadrícula ↔ lista (se recuerda entre visitas).
+  const vistaGuardada = localStorage.getItem("vista");
+  if (vistaGuardada === "lista") grid.setModo("lista");
+  for (const btn of $vistaToggle.querySelectorAll("button")) {
+    btn.addEventListener("click", () => {
+      grid.setModo(btn.dataset.vista);
+      localStorage.setItem("vista", btn.dataset.vista);
+      $vistaToggle.querySelectorAll("button").forEach((b) => b.classList.toggle("activo", b === btn));
+    });
+    btn.classList.toggle("activo", btn.dataset.vista === (vistaGuardada ?? "cuadricula"));
+  }
 
   $tag.addEventListener("change", async () => {
     filtros.tag = $tag.value;
