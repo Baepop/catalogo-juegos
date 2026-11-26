@@ -117,7 +117,7 @@ body {
   display: block;
   background: var(--panel-2);
 }
-.card__cuerpo { padding: 8px 10px 0; }
+.card__cuerpo { padding: 9px 14px 0; }
 .card__nombre {
   display: block;
   font-weight: 600;
@@ -208,6 +208,25 @@ body {
   color: var(--texto-suave);
   font-size: 0.8rem;
   padding: 16px;
+}
+
+/* Móvil: tarjetas más pequeñas (2 columnas) y márgenes compactos */
+@media (max-width: 540px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 6px 12px 32px;
+  }
+  .section { padding: 8px 12px 0; }
+  .section__title { font-size: 1rem; margin-bottom: 8px; }
+  .toolbar { padding: 10px 12px; gap: 8px; }
+  .topbar { padding: 16px 12px 6px; }
+  .card__cuerpo { padding: 7px 10px 0; }
+  .card__nombre { font-size: 0.82rem; }
+  .card__meta { gap: 4px; margin-top: 5px; }
+  .chip { font-size: 0.62rem; padding: 1px 6px; }
+  .row .card { flex: 0 0 200px; }
+  .row .card--big { flex: 0 0 220px; }
 }
 
 /* Indicador de carga */
