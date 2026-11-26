@@ -1,0 +1,12 @@
+{
+  "name": "catalogo-juegos",
+  "version": "1.0.0",
+  "description": "Catálogo de juegos estático con búsqueda instantánea",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build/build.mjs",
+    "test": "node --test tests/",
+    "start": "npx -y serve dist"
+  }
+}
