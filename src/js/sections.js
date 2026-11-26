@@ -1,6 +1,7 @@
-// Filas horizontales (⭐ Destacados, 🔥 Más vendidos). Tarjetas grandes reutilizables.
+// Filas horizontales (Destacados, Los más vendidos). Tarjetas grandes reutilizables.
 import { headerUrl, PLACEHOLDER_IMG } from "./steam.js";
 import { openDetail } from "./detail.js";
+import { icono } from "./iconos.js";
 
 /**
  * Pinta ids (appids) en la fila del section cuyo contenedor es containerEl.
@@ -65,7 +66,7 @@ function crearTarjetaGrande(appid, name, nsfw, ctx) {
   if (ctx.installRequired?.has(appid)) {
     const chip = document.createElement("span");
     chip.className = "chip chip--instalacion";
-    chip.textContent = "⚙ Requiere instalación";
+    chip.append(icono("herramienta"), "Requiere instalación");
     meta.append(chip);
   }
 

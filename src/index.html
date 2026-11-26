@@ -14,21 +14,24 @@
   </header>
 
   <section class="section" id="seccion-destacados" hidden>
-    <h2 class="section__title">⭐ Destacados</h2>
+    <h2 class="section__title"><span class="icono icono--estrella"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>Destacados</h2>
     <div class="row" id="destacados"></div>
   </section>
 
   <section class="section" id="seccion-mas-vendidos" hidden>
-    <h2 class="section__title">🔥 Los más vendidos</h2>
+    <h2 class="section__title"><span class="icono icono--acento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>Los más vendidos</h2>
     <div class="row" id="mas-vendidos"></div>
   </section>
 
   <div class="toolbar">
-    <input type="search" id="buscar" class="toolbar__search"
-           placeholder="🔍 Buscar juego por nombre o appid…" autocomplete="off">
+    <div class="buscador">
+      <span class="icono buscador__icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+      <input type="search" id="buscar" class="toolbar__search"
+             placeholder="Buscar juego por nombre o appid…" autocomplete="off">
+    </div>
     <div class="vista-toggle" id="vista-toggle" hidden role="group" aria-label="Modo de vista">
-      <button type="button" data-vista="cuadricula" class="activo" title="Cuadrícula" aria-label="Ver en cuadrícula">▦</button>
-      <button type="button" data-vista="lista" title="Lista" aria-label="Ver en lista">☰</button>
+      <button type="button" data-vista="cuadricula" class="activo" title="Cuadrícula" aria-label="Ver en cuadrícula"><span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span></button>
+      <button type="button" data-vista="lista" title="Lista" aria-label="Ver en lista"><span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></span></button>
     </div>
     <select id="filtro-tag" class="toolbar__select" hidden></select>
     <label class="toolbar__toggle" id="toggle-nsfw-wrap" hidden>

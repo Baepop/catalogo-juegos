@@ -74,9 +74,28 @@ body {
   backdrop-filter: blur(6px);
   z-index: 5;
 }
+/* Iconos SVG (capas de trazos, color heredado) */
+.icono { display: inline-flex; width: 1em; height: 1em; vertical-align: -0.12em; flex-shrink: 0; }
+.icono svg { width: 100%; height: 100%; }
+.section__title .icono { width: 1.15em; height: 1.15em; margin-right: 7px; color: var(--acento); }
+.chip .icono { width: 1em; height: 1em; margin-right: 4px; }
+
+/* Buscador con lupa */
+.buscador { position: relative; flex: 1 1 240px; min-width: 200px; display: flex; }
+.buscador__icono {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--texto-suave);
+  width: 1.1rem;
+  height: 1.1rem;
+  pointer-events: none;
+}
+.buscador .toolbar__search { padding-left: 38px; }
+
 .toolbar__search {
-  flex: 1 1 240px;
-  min-width: 200px;
+  width: 100%;
   padding: 10px 14px;
   border-radius: var(--radio);
   border: 1px solid var(--borde);

@@ -2,6 +2,7 @@
 // Modo "cuadricula" (tarjetas) o "lista" (filas compactas). Ambos disparan
 // 'card-open' con detail.appid al hacer clic.
 import { headerUrl, PLACEHOLDER_IMG } from "./steam.js";
+import { icono } from "./iconos.js";
 
 /**
  * createGrid(container, opts) → { setItems, setFilter, setModo }
@@ -63,7 +64,12 @@ export function createGrid(container, opts = {}) {
     meta.className = "card__meta";
     for (const g of generos(appid).slice(0, 3)) meta.append(chip(g));
     if (nsfw) meta.append(chip("NSFW", "chip chip--nsfw"));
-    if (flagged(appid)) meta.append(chip("⚙ Requiere instalación", "chip chip--instalacion"));
+    if (flagged(appid)) {
+    const c = document.createElement("span");
+    c.className = "chip chip--instalacion";
+    c.append(icono("herramienta"), "Requiere instalación");
+    meta.append(c);
+  }
     return meta;
   }
 
