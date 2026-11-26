@@ -30,7 +30,6 @@ export const estado = {
 let grid = null;
 let nombresNorm = [];  // nombres normalizados en paralelo a filas
 let ordenAleatorio = null; // barajado una vez por sesión
-let tagsPos = null;    // Map tag → Set(posiciones), carga diferida
 const filtros = { q: "", tag: "", orden: "aleatorio", nsfw: false, instalacion: false };
 
 function formatos(n) {
@@ -42,7 +41,7 @@ function construirFiltro() {
   return (fila, pos) => {
     const [appid, , , nsfw] = fila;
     if (!matches(nombresNorm[pos], appid, q)) return false;
-    if (filtros.tag && !tagsPos?.get(filtros.tag)?.has(pos)) return false;
+    if (filtros.tag && !estado.tagsPorPos[pos]?.includes(filtros.tag)) return false;
     if (!filtros.nsfw && nsfw) return false;
     if (filtros.instalacion && !estado.installRequired.has(appid)) return false;
     return true;
@@ -75,12 +74,6 @@ function aplicar() {
   grid.setItems(filas);
 }
 
-async function asegurarTagIndex() {
-  if (tagsPos) return;
-  const raw = await fetch("data/tag-index.json").then((r) => r.json());
-  tagsPos = new Map(Object.entries(raw).map(([t, posiciones]) => [t, new Set(posiciones)]));
-}
-
 function debounce(fn, ms) {
   let id;
   return (...args) => {
@@ -99,15 +92,22 @@ function avisarNsfw() {
 
 async function init() {
   try {
-    const [manifest, index, tags] = await Promise.all([
+    const [manifest, index, tags, tagIndex] = await Promise.all([
       fetch("data/manifest.json").then((r) => r.json()),
       fetch("data/index.json").then((r) => r.json()),
       fetch("data/tags.json").then((r) => r.json()),
+      fetch("data/tag-index.json").then((r) => r.json()),
     ]);
     estado.manifest = manifest;
     estado.filas = index.g;
     estado.imgMap = index.img;
     estado.posicion = new Map(index.g.map((fila, i) => [fila[0], i]));
+    // Géneros por posición (para chips y filtro de etiquetas).
+    const tagsPorPos = new Array(index.g.length);
+    for (const [t, posiciones] of Object.entries(tagIndex)) {
+      for (const p of posiciones) (tagsPorPos[p] ??= []).push(t);
+    }
+    estado.tagsPorPos = tagsPorPos;
     // Orden aleatorio por sesión (se baraja una vez).
     ordenAleatorio = barajar(index.g.length);
     nombresNorm = index.g.map((fila) => normalizeText(fila[1]));
@@ -133,6 +133,7 @@ async function init() {
   grid = createGrid($grilla, {
     imgMap: estado.imgMap,
     isFlagged: (appid) => estado.installRequired.has(appid),
+    generos: (appid) => estado.tagsPorPos[estado.posicion.get(appid)] ?? [],
   });
   grid.setItems(estado.filas);
 
@@ -149,9 +150,8 @@ async function init() {
 
   $orden.addEventListener("change", () => { filtros.orden = $orden.value; aplicar(); });
 
-  $tag.addEventListener("change", async () => {
+  $tag.addEventListener("change", () => {
     filtros.tag = $tag.value;
-    if (filtros.tag) await asegurarTagIndex();
     aplicar();
   });
 
@@ -229,6 +229,7 @@ function contextoSecciones() {
     imgMap: estado.imgMap,
     chunkSize: estado.manifest.chunkSize,
     installRequired: estado.installRequired,
+    generos: (appid) => estado.tagsPorPos[estado.posicion.get(appid)] ?? [],
   };
 }
 

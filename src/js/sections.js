@@ -20,15 +20,15 @@ export function renderRow(containerEl, ids, ctx) {
       console.warn(`secciones: appid ${id} no está en el catálogo; omitido`);
       continue;
     }
-    const [appid, name, type, nsfw] = ctx.filas[pos];
-    const card = crearTarjetaGrande(appid, name, type, nsfw, ctx);
+    const [appid, name, , nsfw] = ctx.filas[pos];
+    const card = crearTarjetaGrande(appid, name, nsfw, ctx);
     containerEl.append(card);
   }
   seccion.hidden = containerEl.children.length === 0;
   return containerEl.children.length > 0;
 }
 
-function crearTarjetaGrande(appid, name, type, nsfw, ctx) {
+function crearTarjetaGrande(appid, name, nsfw, ctx) {
   const btn = document.createElement("button");
   btn.className = "card card--big";
   btn.type = "button";
@@ -50,11 +50,11 @@ function crearTarjetaGrande(appid, name, type, nsfw, ctx) {
 
   const meta = document.createElement("span");
   meta.className = "card__meta";
-  if (type) {
-    const chip = document.createElement("span");
-    chip.className = "chip";
-    chip.textContent = type;
-    meta.append(chip);
+  for (const g of (ctx.generos?.(appid) ?? []).slice(0, 3)) {
+    const chipGenero = document.createElement("span");
+    chipGenero.className = "chip";
+    chipGenero.textContent = g;
+    meta.append(chipGenero);
   }
   if (nsfw) {
     const chip = document.createElement("span");

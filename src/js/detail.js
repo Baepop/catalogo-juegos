@@ -94,9 +94,8 @@ export async function openDetail(appid, ctx) {
     caja.append(alerta);
   }
 
-  if (datos.type) caja.append(filaEtiqueta("Tipo", datos.type));
   if (datos.added) caja.append(filaEtiqueta("En el catálogo desde", datos.added));
-  if (datos.tags?.length) caja.append(filaEtiqueta("Etiquetas", datos.tags.join(", ")));
+  if (datos.tags?.length) caja.append(filaEtiqueta("Géneros", datos.tags.join(", ")));
 
   if (datos.dlc?.length) {
     const h3 = document.createElement("h3");

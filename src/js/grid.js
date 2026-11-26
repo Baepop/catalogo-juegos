@@ -12,6 +12,7 @@ export function createGrid(container, opts = {}) {
   const batch = opts.batch ?? 60;
   const imgMap = opts.imgMap ?? {};
   const flagged = opts.isFlagged ?? (() => false);
+  const generos = opts.generos ?? (() => []);
   const vacioEl = document.getElementById("sin-resultados");
 
   let todas = [];   // filas tras aplicar filtro
@@ -32,7 +33,7 @@ export function createGrid(container, opts = {}) {
     if (vacioEl) vacioEl.hidden = todas.length > 0;
   }
 
-  function crearTarjeta([appid, name, type, nsfw]) {
+  function crearTarjeta([appid, name, , nsfw]) {
     const btn = document.createElement("button");
     btn.className = "card";
     btn.type = "button";
@@ -57,11 +58,11 @@ export function createGrid(container, opts = {}) {
 
     const meta = document.createElement("span");
     meta.className = "card__meta";
-    if (type) {
-      const chipTipo = document.createElement("span");
-      chipTipo.className = "chip";
-      chipTipo.textContent = type;
-      meta.appendChild(chipTipo);
+    for (const g of generos(appid).slice(0, 3)) {
+      const chipGenero = document.createElement("span");
+      chipGenero.className = "chip";
+      chipGenero.textContent = g;
+      meta.append(chipGenero);
     }
     if (nsfw) {
       const chipNsfw = document.createElement("span");
@@ -75,7 +76,6 @@ export function createGrid(container, opts = {}) {
       chip.textContent = "⚙ Requiere instalación";
       meta.append(chip);
     }
-    // (Task 8 añade aquí nada más; flags llegan por isFlagged)
 
     cuerpo.append(nombre, meta);
     btn.append(img, cuerpo);
