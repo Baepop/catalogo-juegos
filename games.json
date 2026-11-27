@@ -197993,7 +197993,7 @@
         "appid": "386180",
         "name": "Crossout",
         "added_date": "2025-10-16T13:43:36.395158+00:00",
-        "updated_date": "2026-11-19T22:38:16.313807+00:00",
+        "updated_date": "2026-11-27T14:51:48.290053+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -377523,7 +377523,7 @@
         "appid": "667530",
         "name": "Drunken Wrestlers 2",
         "added_date": "2025-10-05T19:55:39.720385+00:00",
-        "updated_date": "2026-11-26T06:58:34.470653+00:00",
+        "updated_date": "2026-11-27T14:51:48.290053+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -528967,7 +528967,7 @@
         "appid": "933110",
         "name": "Age of Empires III: Definitive Edition",
         "added_date": "2025-06-27T02:33:24.191689+00:00",
-        "updated_date": "2026-11-12T08:22:41.761094+00:00",
+        "updated_date": "2026-11-27T14:51:48.290053+00:00",
         "type": "Game",
         "tags": [
             "Strategy",
@@ -647254,7 +647254,7 @@
         "nsfw": false,
         "drm": false,
         "added_date": "2026-01-17T08:51:25.538601+00:00",
-        "updated_date": "2026-11-27T08:26:44.080998+00:00",
+        "updated_date": "2026-11-27T14:51:48.290053+00:00",
         "dlc": {
             "1907550": {
                 "name": "Perfect Tides Original Game Soundtrack",
@@ -756749,7 +756749,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1375750/d8e9440137e70a2724afcecee04b0d18d095f402/header.jpg?t=1778855847",
         "added_date": "2026-06-09T10:42:39.452714+00:00",
-        "updated_date": "2026-11-17T18:32:07.737053+00:00"
+        "updated_date": "2026-11-27T14:51:48.290053+00:00"
     },
     {
         "appid": "1375870",
@@ -805696,7 +805696,7 @@
         "appid": "1492750",
         "name": "Mega Knockdown",
         "added_date": "2025-07-21T08:35:31.671912+00:00",
-        "updated_date": "2026-11-24T06:50:49.326696+00:00",
+        "updated_date": "2026-11-27T14:51:48.290053+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -1187908,7 +1187908,7 @@
         "nsfw": true,
         "drm": false,
         "added_date": "2026-02-01T17:17:35.183863+00:00",
-        "updated_date": "2026-11-27T08:26:44.080998+00:00",
+        "updated_date": "2026-11-27T14:51:48.290053+00:00",
         "dlc": {
             "4978060": {
                 "name": "MMA Life Simulator Soundtrack",
@@ -1366399,7 +1366399,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3413800/4402ae5d305a262d89943ad0843647ce680d2ddf/header.jpg?t=1785521613",
         "added_date": "2026-08-03T23:03:25.973555+00:00",
-        "updated_date": "2026-11-27T08:26:44.080998+00:00"
+        "updated_date": "2026-11-27T14:51:48.290053+00:00"
     },
     {
         "appid": "3413810",
@@ -1430183,7 +1430183,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3904850/d91f2e97c92cb98f97b3c773ff1e2d84bf6bc127/header.jpg?t=1786035600",
         "added_date": "2026-08-06T22:28:59.973776+00:00",
-        "updated_date": "2026-11-24T17:03:51.975119+00:00"
+        "updated_date": "2026-11-27T14:51:48.290053+00:00"
     },
     {
         "appid": "3904960",
@@ -1458233,7 +1458233,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241840/6919581d33e89ab502faae653c89d3af6ead5584/header.jpg?t=1782836543",
         "added_date": "2026-09-30T02:56:30.043944+00:00",
-        "updated_date": "2026-11-27T08:26:44.080998+00:00"
+        "updated_date": "2026-11-27T14:51:48.290053+00:00"
     },
     {
         "appid": "4241850",
@@ -1470504,7 +1470504,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4491210/9ffeb4df737a585c55dc9bd337259091180ad04b/header.jpg?t=1777825352",
         "added_date": "2026-05-19T09:17:24.342002+00:00",
-        "updated_date": "2026-11-23T21:44:01.013794+00:00"
+        "updated_date": "2026-11-27T14:51:48.290053+00:00"
     },
     {
         "appid": "4491360",
@@ -1476139,7 +1476139,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622930/cc4608dcad72f2030be942a6580e0035f84277a3/header.jpg?t=1795190449",
         "added_date": "2026-11-25T18:33:18.032578+00:00",
-        "updated_date": "2026-11-26T08:46:35.014994+00:00"
+        "updated_date": "2026-11-27T14:51:48.290053+00:00"
     },
     {
         "appid": "4623570",
@@ -1481620,7 +1481620,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4804750/44742ebb45c088e015dd22e15a2952728e17ce5b/header.jpg?t=1783620649",
         "added_date": "2026-11-15T11:40:38.322391+00:00",
-        "updated_date": "2026-11-26T00:57:02.829413+00:00"
+        "updated_date": "2026-11-27T14:51:48.290053+00:00"
     },
     {
         "appid": "4805090",
