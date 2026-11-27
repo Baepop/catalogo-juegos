@@ -6,6 +6,7 @@ import {
   splitChunks,
   buildIndex,
   countTags,
+  filtrarJuegos,
 } from "../build/lib.js";
 
 const STD = (appid) =>
@@ -120,4 +121,17 @@ test("normalizeGames: si un appid repetido cambia de tipo, gana el 'game'", () =
   assert.equal(games.length, 1);
   assert.equal(games[0].type, "game");
   assert.equal(games[0].name, "Half-Life");
+});
+
+test("filtrarJuegos: deja solo type game y sin el tag Free To Play (insensible a mayúsculas)", () => {
+  const mk = (appid, type, tags) => ({ appid, name: "x" + appid, type, tags, nsfw: false, dlc: [], added: null, img: null });
+  const games = [
+    mk("10", "game", ["Action"]),
+    mk("20", "game", ["Free To Play"]),      // fuera por F2P
+    mk("30", "game", ["free to play"]),      // fuera (caja distinta)
+    mk("40", "demo", []),                    // fuera por tipo
+    mk("50", "Game", ["Action"]),            // entra (game con mayúscula)
+  ];
+  const out = filtrarJuegos(games);
+  assert.deepEqual(out.map((g) => g.appid), ["10", "50"]);
 });

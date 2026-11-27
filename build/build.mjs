@@ -6,6 +6,7 @@ import {
   buildIndex,
   countTags,
   sortGames,
+  filtrarJuegos,
 } from "./lib.js";
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, cpSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -17,8 +18,8 @@ const kb = (p) => `${(statSync(p).size / 1024).toFixed(0)} KB`;
 // 1. Normalizar catálogo
 const raw = JSON.parse(readFileSync(join(ROOT, "games.json"), "utf8"));
 const { games, warnings } = normalizeGames(raw);
-// Solo juegos completos (decisión del dueño): type "game" exacto.
-const juegos = games.filter((g) => g.type === "game");
+// Solo juegos completos (decisión del dueño): type "game" y sin Free To Play.
+const juegos = filtrarJuegos(games);
 const sorted = sortGames(juegos);
 
 // 2. Generar dist/

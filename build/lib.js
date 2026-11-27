@@ -85,6 +85,15 @@ export function sortGames(games) {
   );
 }
 
+/** Solo juegos completos y sin Free To Play (decisión del dueño del catálogo). */
+export function filtrarJuegos(games) {
+  return games.filter(
+    (g) =>
+      normalizeText(g.type) === "game" &&
+      !g.tags.some((t) => normalizeText(t) === "free to play"),
+  );
+}
+
 /**
  * Índice compacto ordenado alfabético (normalizado): 
  * { g: [[appid, name, type, nsfw(0|1)], ...], img: { appid: url } }.
