@@ -15,6 +15,7 @@ export function createGrid(container, opts = {}) {
   const imgMap = opts.imgMap ?? {};
   const flagged = opts.isFlagged ?? (() => false);
   const generos = opts.generos ?? (() => []);
+  const denuvo = opts.esDenuvo ?? (() => false);
   const vacioEl = document.getElementById("sin-resultados");
 
   let modo = "cuadricula";
@@ -63,13 +64,19 @@ export function createGrid(container, opts = {}) {
     const meta = document.createElement("span");
     meta.className = "card__meta";
     for (const g of generos(appid).slice(0, 3)) meta.append(chip(g));
+    if (denuvo(appid)) {
+      const c = document.createElement("span");
+      c.className = "chip chip--denuvo";
+      c.append(icono("escudo"), "Denuvo");
+      meta.append(c);
+    }
     if (nsfw) meta.append(chip("NSFW", "chip chip--nsfw"));
     if (flagged(appid)) {
-    const c = document.createElement("span");
-    c.className = "chip chip--instalacion";
-    c.append(icono("herramienta"), "Requiere instalación");
-    meta.append(c);
-  }
+      const c = document.createElement("span");
+      c.className = "chip chip--instalacion";
+      c.append(icono("herramienta"), "Requiere instalación");
+      meta.append(c);
+    }
     return meta;
   }
 

@@ -251,6 +251,7 @@ body {
   border: 1px solid var(--borde);
 }
 .chip--instalacion { color: #fde68a; border-color: #92400e; background: #451a03; }
+.chip--denuvo { color: #fecaca; border-color: #7f1d1d; background: #450a0a; }
 .chip--nsfw { color: #fda4af; border-color: #881337; background: #4c0519; }
 
 /* Modal */
@@ -295,6 +296,11 @@ body {
   border-radius: 8px;
   padding: 10px 14px;
   margin: 12px 0;
+}
+.ficha__alerta--denuvo {
+  background: #450a0a;
+  border-color: #7f1d1d;
+  color: #fecaca;
 }
 .ficha__dlcs { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; }
 .ficha__dlc { font-size: 0.8rem; color: var(--texto-suave); }

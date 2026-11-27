@@ -55,6 +55,7 @@ export function normalizeGames(raw) {
       name: item.name ?? "",
       type: String(item.type ?? "").toLowerCase().trim(),
       nsfw: Boolean(item.nsfw),
+      drm: Boolean(item.drm),
       tags: Array.isArray(item.tags) ? item.tags : [],
       dlc: dlcEntries,
       added: typeof item.added_date === "string" && item.added_date.length >= 10
@@ -92,6 +93,14 @@ export function filtrarJuegos(games) {
       normalizeText(g.type) === "game" &&
       !g.tags.some((t) => normalizeText(t) === "free to play"),
   );
+}
+
+/** Appids (presentes en el catálogo) que tienen fixes en fixes.json. */
+export function appidsConFixes(games, fixesRaw) {
+  const catalogo = new Set(games.map((g) => g.appid));
+  return (Array.isArray(fixesRaw) ? fixesRaw : [])
+    .map((e) => String(e?.appid ?? ""))
+    .filter((id) => id && catalogo.has(id));
 }
 
 /**

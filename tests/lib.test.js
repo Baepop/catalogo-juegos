@@ -7,6 +7,7 @@ import {
   buildIndex,
   countTags,
   filtrarJuegos,
+  appidsConFixes,
 } from "../build/lib.js";
 
 const STD = (appid) =>
@@ -134,4 +135,26 @@ test("filtrarJuegos: deja solo type game y sin el tag Free To Play (insensible a
   ];
   const out = filtrarJuegos(games);
   assert.deepEqual(out.map((g) => g.appid), ["10", "50"]);
+});
+
+test("normalizeGames: arrastra el flag drm", () => {
+  const raw = [
+    { appid: "1900", name: "Earth 2160", type: "game", tags: [], nsfw: false, dlc: {}, drm: true },
+    { appid: "220", name: "Half-Life 2", type: "game", tags: [], nsfw: false, dlc: {}, drm: false },
+    { appid: "400", name: "Portal", type: "game", tags: [], nsfw: false, dlc: {} },
+  ];
+  const { games } = normalizeGames(raw);
+  assert.equal(games[0].drm, true);
+  assert.equal(games[1].drm, false);
+  assert.equal(games[2].drm, false); // ausente = false
+});
+
+test("appidsConFixes: solo appids presentes en el catálogo", () => {
+  const games = [{ appid: "3768760" }, { appid: "220" }];
+  const fixesRaw = [
+    { appid: "3768760", fixes: [{ href: "x" }] },
+    { appid: "9999999", fixes: [{ href: "x" }] }, // fuera del catálogo
+  ];
+  const r = appidsConFixes(games, fixesRaw);
+  assert.deepEqual(r, ["3768760"]);
 });

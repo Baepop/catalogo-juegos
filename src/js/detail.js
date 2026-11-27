@@ -86,6 +86,13 @@ export async function openDetail(appid, ctx) {
     caja.append(alerta);
   }
 
+  if (datos.drm) {
+    const denuvo = document.createElement("div");
+    denuvo.className = "ficha__alerta ficha__alerta--denuvo";
+    denuvo.append(icono("escudo"), "Este juego usa DRM Denuvo");
+    caja.append(denuvo);
+  }
+
   if (datos.added) caja.append(filaEtiqueta("En el catálogo desde", datos.added));
   if (datos.tags?.length) caja.append(filaEtiqueta("Géneros", datos.tags.join(", ")));
 

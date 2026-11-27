@@ -2,3 +2,4 @@ dist/
 node_modules/
 .wrangler/
 .github/workflows/supabase-keepalive.yml
+.dev/

@@ -24,8 +24,9 @@ export const estado = {
   posicion: new Map(),        // appid → posición en el índice (→ trozo)
   imgMap: {},                 // appid → URL de imagen no estándar
   manifest: null,
-  featured: [],               // number[] (Task 6)
-  installRequired: new Set(), // Task 6
+  featured: [],               // number[] (custom.json o Steam)
+  denuvo: new Set(),          // appids con drm true
+  requieren: new Set(),       // requieren instalación: fixes.json ∪ custom.json
 };
 
 let grid = null;
@@ -45,9 +46,14 @@ function construirFiltro() {
     if (!matches(nombresNorm[pos], appid, q)) return false;
     if (filtros.tag && !estado.tagsPorPos[pos]?.includes(filtros.tag)) return false;
     if (!filtros.nsfw && nsfw) return false;
-    if (filtros.instalacion && !estado.installRequired.has(appid)) return false;
+    if (filtros.instalacion && !estado.requieren.has(appid)) return false;
     return true;
   };
+}
+
+/** ¿Hay algún filtro o búsqueda activa? Con filtro → A-Z; sin → aleatorio. */
+function hayFiltroActivo() {
+  return Boolean(filtros.q || filtros.tag || filtros.nsfw || filtros.instalacion);
 }
 
 /** Fisher-Yates sobre las posiciones del índice; una vez por sesión. */
@@ -63,13 +69,13 @@ function barajar(n) {
 function aplicar() {
   if (!grid) return;
   const filtro = construirFiltro();
-  // Indagando → orden aleatorio por sesión; buscando → A-Z.
-  const q = normalizeText(filtros.q);
-  const posiciones = q ? [...estado.filas.keys()] : ordenAleatorio;
+  // Con filtro o búsqueda → A-Z; sin nada → aleatorio por sesión.
+  const posiciones = hayFiltroActivo() ? [...estado.filas.keys()] : ordenAleatorio;
   const filas = [...posiciones]
     .filter((pos) => filtro(estado.filas[pos], pos))
     .map((pos) => estado.filas[pos]);
   // Coincidencia exacta de appid primero (buscar "620" debe mostrar Portal 2 arriba).
+  const q = normalizeText(filtros.q);
   if (q) filas.sort((a, b) => (a[0] === q ? 0 : 1) - (b[0] === q ? 0 : 1));
   grid.setItems(filas);
 }
@@ -101,6 +107,9 @@ async function init() {
     estado.filas = index.g;
     estado.imgMap = index.img;
     estado.posicion = new Map(index.g.map((fila, i) => [fila[0], i]));
+    // Denuvo (drm true) y "requieren instalación" según fixes.json del build.
+    estado.denuvo = new Set(index.d ?? []);
+    for (const id of index.req ?? []) estado.requieren.add(id);
     // Orden aleatorio por sesión (se baraja una vez).
     ordenAleatorio = barajar(index.g.length);
     nombresNorm = index.g.map((fila) => normalizeText(fila[1]));
@@ -138,8 +147,9 @@ async function init() {
 
   grid = createGrid($grilla, {
     imgMap: estado.imgMap,
-    isFlagged: (appid) => estado.installRequired.has(appid),
+    isFlagged: (appid) => estado.requieren.has(appid),
     generos: (appid) => estado.tagsPorPos?.[estado.posicion.get(appid)] ?? [],
+    esDenuvo: (appid) => estado.denuvo.has(appid),
   });
   aplicar(); // primer render YA en orden aleatorio (I-2)
 
@@ -196,13 +206,14 @@ async function init() {
       posicion: pos,
       chunkSize: estado.manifest.chunkSize,
       imgMap: estado.imgMap,
-      flagged: estado.installRequired,
+      flagged: estado.requieren,
     });
   });
 
-  // custom.json (remoto → local): flags de instalación + destacados manuales.
+  // custom.json (remoto → local): se fusiona con los fixes.json del build en
+  // el set de "requieren instalación".
   const custom = await cargarCustom();
-  estado.installRequired = custom.installRequired;
+  for (const id of custom.installRequired) estado.requieren.add(id);
 
   // Destacados: manual > /api/featured > snapshot del build. Solo existentes.
   let idsDestacados = custom.featured.map(String);
@@ -245,7 +256,8 @@ function contextoSecciones() {
     posicion: estado.posicion,
     imgMap: estado.imgMap,
     chunkSize: estado.manifest.chunkSize,
-    installRequired: estado.installRequired,
+    installRequired: estado.requieren,
+    denuvo: estado.denuvo,
     generos: (appid) => estado.tagsPorPos[estado.posicion.get(appid)] ?? [],
   };
 }
