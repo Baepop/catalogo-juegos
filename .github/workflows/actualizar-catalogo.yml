@@ -1,0 +1,33 @@
+name: Actualizar catálogo
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Descargar catálogo y fixes desde generator.ryuu.lol
+        run: |
+          curl -fsSL -o games.json "https://generator.ryuu.lol/files/games.json" || { echo "games.json fallo"; exit 1; }
+          curl -fsSL -o fixes.json "https://generator.ryuu.lol/files/fixes.json" || { echo "fixes.json fallo"; exit 1; }
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validar que los descargados son JSON validos
+        run: node -e "JSON.parse(require('fs').readFileSync('games.json','utf8')); JSON.parse(require('fs').readFileSync('fixes.json','utf8')); console.log('JSON valido')"
+
+      - name: Commit y push si cambio algo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add games.json fixes.json
+          git diff --cached --quiet || (git commit -m "chore: catalogo actualizado desde generator.ryuu.lol" && git push)
