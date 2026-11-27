@@ -28,7 +28,7 @@ function leer(clave, now) {
 }
 
 /**
- * Top 15 por ventas. Devuelve number[] o null si no hay datos.
+ * Top 15 por instalaciones. Devuelve number[] o null si no hay datos.
  * Nunca lanza: con Supabase caído usa el respaldo, y sin respaldo da null.
  */
 export async function loadTop() {
@@ -41,13 +41,13 @@ export async function loadTop() {
   }
 
   try {
+    // RPC top_instalados(): agregado público sin nombres de clientes.
     const r = await fetch(
-      `${CONFIG.SUPABASE_URL}/rest/v1/best_sellers?select=appid,ventas&order=ventas.desc&limit=15`,
+      `${CONFIG.SUPABASE_URL}/rest/v1/rpc/top_instalados?n=15`,
       {
         headers: {
           apikey: CONFIG.SUPABASE_ANON_KEY,
           Authorization: `Bearer ${CONFIG.SUPABASE_ANON_KEY}`,
-          Range: "0-14",
         },
       },
     );

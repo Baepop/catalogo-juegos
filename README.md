@@ -20,14 +20,18 @@ Pages.
 2. Commit. En ~5 minutos la página lo refleja (lectura remota con caché).
    Si traes appids en `featured`, anulan los destacados automáticos.
 
-### 3. Los más vendidos (Supabase)
-1. Crea un proyecto gratis en [supabase.com](https://supabase.com).
-2. SQL Editor → pega el contenido de `supabase/migration-best-sellers.sql` y ejecútalo.
-3. Table Editor → tabla `best_sellers`: agrega filas (appid, ventas) o hazlo
-   por SQL. La página muestra el top 15 por `ventas` (caché de 1 h).
-4. Copia la URL y la anon key del proyecto a `src/js/config.js`
-   (`SUPABASE_URL`, `SUPABASE_ANON_KEY`) — son públicas por diseño (RLS solo
-   permite SELECT) — y haz commit.
+### 3. Los más vendidos (registro de instalaciones)
+Cada vez que un cliente recibe un juego, lo anotas en la tabla `instalaciones`:
+1. Supabase → **Table Editor** → tabla `instalaciones` → *Add row*:
+   - `cliente`: el nombre con el que lo anotes (ej. "Juan").
+   - `appid`: el appid del juego entregado (ej. 620).
+   - `creado` se rellena solo con la fecha.
+2. La página calcula "Los más vendidos" sola: los appids con más filas
+   aparecen primero (top 15, caché 1 h). **Los nombres de clientes nunca
+   son públicos** — la página solo lee el conteo agregado vía la función
+   `top_instalados()`.
+3. La migración completa está en `supabase/migration-best-sellers.sql`
+   (idempotente; incluye datos de demo que puedes borrar desde el Table Editor).
 
 ### 4. Anti-pausa de Supabase
 El plan gratis pausa proyectos sin actividad (~1 semana). El workflow
