@@ -538,7 +538,7 @@
         "appid": "570",
         "name": "Dota 2",
         "added_date": "2025-10-20T07:38:46.639026+00:00",
-        "updated_date": "2026-12-05T08:38:33.824909+00:00",
+        "updated_date": "2026-12-07T02:41:03.035161+00:00",
         "type": "game",
         "tags": [
             "Action",
@@ -28412,7 +28412,7 @@
         ],
         "nsfw": false,
         "added_date": "2025-11-20T19:48:02.779735+00:00",
-        "updated_date": "2026-12-06T20:16:30.701529+00:00",
+        "updated_date": "2026-12-07T02:41:03.035161+00:00",
         "drm": false,
         "dlc": {
             "4748770": {
@@ -34285,7 +34285,7 @@
         "appid": "80310",
         "name": "Gemini Rue",
         "added_date": "2025-06-27T02:33:46.953731+00:00",
-        "updated_date": "2026-11-27T05:29:27.087156+00:00",
+        "updated_date": "2026-12-07T02:41:03.035161+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -34305,7 +34305,7 @@
         "appid": "80330",
         "name": "The Blackwell Legacy",
         "added_date": "2025-09-27T08:09:28.842759+00:00",
-        "updated_date": "2026-11-03T14:47:26.723563+00:00",
+        "updated_date": "2026-12-07T02:41:03.035161+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -34325,7 +34325,7 @@
         "appid": "80340",
         "name": "Blackwell Unbound",
         "added_date": "2025-06-27T02:33:08.519075+00:00",
-        "updated_date": "2026-11-27T05:29:27.087156+00:00",
+        "updated_date": "2026-12-07T02:41:03.035161+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -34345,7 +34345,7 @@
         "appid": "80350",
         "name": "Blackwell Convergence",
         "added_date": "2025-06-27T02:32:14.646361+00:00",
-        "updated_date": "2026-11-03T14:47:56.744756+00:00",
+        "updated_date": "2026-12-07T02:41:03.035161+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -34365,7 +34365,7 @@
         "appid": "80360",
         "name": "Blackwell Deception",
         "added_date": "2025-06-27T02:32:17.258751+00:00",
-        "updated_date": "2026-11-03T14:48:11.736239+00:00",
+        "updated_date": "2026-12-07T02:41:03.035161+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -79762,7 +79762,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247970/c0d86dfb1e69d6165de8556949746d46e1d28f96/header.jpg?t=1786110952",
         "added_date": "2026-08-09T04:48:16.004989+00:00",
-        "updated_date": "2026-12-06T17:54:29.209951+00:00"
+        "updated_date": "2026-12-07T02:41:03.035161+00:00"
     },
     {
         "appid": "248140",
@@ -91819,7 +91819,7 @@
         "appid": "253230",
         "name": "A Hat in Time",
         "added_date": "2025-09-11T15:02:20.138572+00:00",
-        "updated_date": "2026-12-04T22:10:59.479900+00:00",
+        "updated_date": "2026-12-07T02:41:18.035816+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -103698,7 +103698,7 @@
         "appid": "271260",
         "name": "Star Control: Origins",
         "added_date": "2025-06-27T02:32:12.475564+00:00",
-        "updated_date": "2026-12-06T10:54:42.220537+00:00",
+        "updated_date": "2026-12-07T04:23:48.396465+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -179583,7 +179583,7 @@
         "appid": "364360",
         "name": "Total War: WARHAMMER",
         "added_date": "2025-06-27T02:31:30.798495+00:00",
-        "updated_date": "2026-12-06T19:07:15.449486+00:00",
+        "updated_date": "2026-12-07T01:32:17.475292+00:00",
         "type": "Game",
         "tags": [
             "Aksiyon",
@@ -336888,7 +336888,7 @@
         "appid": "594570",
         "name": "Total War: WARHAMMER II",
         "added_date": "2025-06-27T02:31:49.847526+00:00",
-        "updated_date": "2026-12-06T19:07:30.450826+00:00",
+        "updated_date": "2026-12-07T01:32:32.476363+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -458305,7 +458305,7 @@
         "appid": "801800",
         "name": "Atomfall",
         "added_date": "2025-10-25T16:48:35.468695+00:00",
-        "updated_date": "2026-11-26T11:03:50.497898+00:00",
+        "updated_date": "2026-12-06T23:46:16.838501+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -471048,7 +471048,7 @@
         "appid": "824850",
         "name": "Some Distant Memory",
         "added_date": "2025-06-27T02:33:45.643728+00:00",
-        "updated_date": "2026-12-06T19:07:30.450826+00:00",
+        "updated_date": "2026-12-07T01:32:32.476363+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -473008,7 +473008,7 @@
         "appid": "829280",
         "name": "Kaze and the Wild Masks",
         "added_date": "2025-06-27T02:34:20.073793+00:00",
-        "updated_date": "2026-11-30T04:25:49.322528+00:00",
+        "updated_date": "2026-12-07T03:55:33.297422+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -477228,7 +477228,7 @@
         "appid": "837510",
         "name": "Pixel Game Maker MV",
         "added_date": "2025-06-27T02:32:33.012599+00:00",
-        "updated_date": "2026-12-06T21:32:01.346192+00:00",
+        "updated_date": "2026-12-07T03:55:48.297872+00:00",
         "type": "Application",
         "tags": [
             "Action",
@@ -488722,7 +488722,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/852720/header.jpg?t=1533091307",
         "added_date": "2026-08-19T22:51:32.970362+00:00",
-        "updated_date": "2026-12-06T20:16:30.701529+00:00"
+        "updated_date": "2026-12-07T02:41:33.037007+00:00"
     },
     {
         "appid": "852750",
@@ -491676,7 +491676,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858100/header.jpg?t=1561631528",
         "added_date": "2026-08-19T16:34:36.381899+00:00",
-        "updated_date": "2026-12-06T20:16:30.701529+00:00"
+        "updated_date": "2026-12-07T02:41:33.037007+00:00"
     },
     {
         "appid": "858170",
@@ -522398,7 +522398,7 @@
         "appid": "917950",
         "name": "Vellum",
         "added_date": "2025-06-27T02:31:34.645501+00:00",
-        "updated_date": "2026-10-28T03:13:13.028421+00:00",
+        "updated_date": "2026-12-06T23:46:46.840855+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -538553,7 +538553,7 @@
         "appid": "955890",
         "name": "War Platform",
         "added_date": "2025-07-21T08:42:21.074853+00:00",
-        "updated_date": "2026-12-04T05:34:01.865368+00:00",
+        "updated_date": "2026-12-07T04:00:03.312044+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -558853,7 +558853,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997240/header.jpg?t=1771228672",
         "added_date": "2026-10-07T14:01:50.299607+00:00",
-        "updated_date": "2026-11-27T23:39:07.827648+00:00"
+        "updated_date": "2026-12-07T04:25:18.402007+00:00"
     },
     {
         "appid": "997270",
@@ -575299,7 +575299,7 @@
         "appid": "1033950",
         "name": "Lamentum",
         "added_date": "2025-06-27T02:32:10.253560+00:00",
-        "updated_date": "2026-12-06T17:54:59.264811+00:00",
+        "updated_date": "2026-12-07T00:21:01.952994+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -587403,7 +587403,7 @@
         "appid": "1058280",
         "name": "Speed Limit",
         "added_date": "2025-06-27T02:34:48.174384+00:00",
-        "updated_date": "2026-12-06T19:07:45.451492+00:00",
+        "updated_date": "2026-12-07T01:32:47.476582+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -623543,7 +623543,7 @@
         "appid": "1124300",
         "name": "HUMANKIND\u2122",
         "added_date": "2025-09-14T01:43:47.585575+00:00",
-        "updated_date": "2026-12-06T20:51:31.140532+00:00",
+        "updated_date": "2026-12-07T03:15:33.162425+00:00",
         "type": "Game",
         "tags": [
             "Strategy"
@@ -642908,7 +642908,7 @@
         "appid": "1163480",
         "name": "Welcome To... Chichester OVN 2 : Master Tormenter Grendel Jinx !?",
         "added_date": "2025-06-27T02:33:45.215829+00:00",
-        "updated_date": "2026-12-06T20:51:31.140532+00:00",
+        "updated_date": "2026-12-07T03:15:48.162771+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -647339,7 +647339,7 @@
         "nsfw": false,
         "drm": false,
         "added_date": "2026-01-17T08:51:25.538601+00:00",
-        "updated_date": "2026-12-06T06:53:26.003737+00:00",
+        "updated_date": "2026-12-07T00:25:46.968361+00:00",
         "dlc": {
             "1907550": {
                 "name": "Perfect Tides Original Game Soundtrack",
@@ -652112,7 +652112,7 @@
         "appid": "1183470",
         "name": "Imperiums: Greek Wars",
         "added_date": "2025-06-27T02:33:59.189754+00:00",
-        "updated_date": "2026-12-06T09:16:26.877148+00:00",
+        "updated_date": "2026-12-07T04:30:48.421048+00:00",
         "type": "Game",
         "tags": [
             "Simulation",
@@ -678523,7 +678523,7 @@
         "appid": "1206410",
         "name": "Kristala",
         "added_date": "2025-06-27T02:34:07.741770+00:00",
-        "updated_date": "2026-12-04T18:44:26.352630+00:00",
+        "updated_date": "2026-12-07T04:31:18.423987+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -682769,7 +682769,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1215940/463f75c014bc0ee1c6daf2ccda036edb28a0bb36/header.jpg?t=1791465185",
         "added_date": "2026-10-08T22:59:09.005888+00:00",
-        "updated_date": "2026-12-06T20:51:46.141728+00:00"
+        "updated_date": "2026-12-07T03:15:48.162771+00:00"
     },
     {
         "appid": "1215990",
@@ -695190,7 +695190,7 @@
         "appid": "1238920",
         "name": "Future Fragments",
         "added_date": "2025-10-29T09:10:15.627299+00:00",
-        "updated_date": "2026-12-06T19:42:15.574125+00:00",
+        "updated_date": "2026-12-07T02:07:02.898402+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -698440,7 +698440,7 @@
         "appid": "1247290",
         "name": "GameGuru MAX",
         "added_date": "2025-07-13T09:23:40.294959+00:00",
-        "updated_date": "2026-12-06T22:08:31.472101+00:00",
+        "updated_date": "2026-12-07T04:32:18.429912+00:00",
         "type": "Application",
         "tags": [
             "Animation & Modeling",
@@ -702610,7 +702610,7 @@
         "appid": "1257030",
         "name": "Heartworm",
         "added_date": "2025-08-14T16:21:42.699203+00:00",
-        "updated_date": "2026-12-06T17:55:14.265519+00:00",
+        "updated_date": "2026-12-07T00:27:17.250451+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -726614,7 +726614,7 @@
         "appid": "1304070",
         "name": "Extra Terrestrial Nation",
         "added_date": "2025-10-13T05:07:03.977523+00:00",
-        "updated_date": "2026-12-06T08:01:56.577882+00:00",
+        "updated_date": "2026-12-07T02:42:03.037556+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -740370,7 +740370,7 @@
         "appid": "1335530",
         "name": "Alisa",
         "added_date": "2025-06-27T02:31:29.060492+00:00",
-        "updated_date": "2026-12-06T17:55:29.266635+00:00",
+        "updated_date": "2026-12-07T00:27:47.252131+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -754296,7 +754296,7 @@
         "appid": "1370630",
         "name": "Sport Girls",
         "added_date": "2025-06-27T02:34:21.661796+00:00",
-        "updated_date": "2026-12-06T22:10:31.479698+00:00",
+        "updated_date": "2026-12-07T04:33:48.434885+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -757351,7 +757351,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1376960/19451683b532273bec9d4d4035c374e4c4590ce4/header.jpg?t=1784086790",
         "added_date": "2026-09-06T21:25:05.631129+00:00",
-        "updated_date": "2026-12-06T18:32:45.227874+00:00"
+        "updated_date": "2026-12-07T04:02:03.318181+00:00"
     },
     {
         "appid": "1377020",
@@ -789345,7 +789345,7 @@
         "appid": "1451480",
         "name": "The Greatest Penguin Heist of All Time",
         "added_date": "2025-06-27T02:33:52.149740+00:00",
-        "updated_date": "2026-12-06T17:55:44.267100+00:00",
+        "updated_date": "2026-12-07T00:58:47.356782+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -791238,7 +791238,7 @@
         "appid": "1455630",
         "name": "THE GAME OF LIFE 2",
         "added_date": "2025-07-19T02:48:42.584240+00:00",
-        "updated_date": "2026-12-06T19:42:30.575106+00:00",
+        "updated_date": "2026-12-07T02:07:17.899066+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -839337,7 +839337,7 @@
         "appid": "1578160",
         "name": "Bots Are Stupid",
         "added_date": "2025-06-27T02:34:59.020867+00:00",
-        "updated_date": "2026-11-12T16:04:57.600931+00:00",
+        "updated_date": "2026-12-07T01:33:02.477820+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -851671,7 +851671,7 @@
         "appid": "1607680",
         "name": "Bread & Fred",
         "added_date": "2025-10-01T03:13:07.303865+00:00",
-        "updated_date": "2026-12-06T15:12:43.304511+00:00",
+        "updated_date": "2026-12-06T23:54:16.867804+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -857120,7 +857120,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1624190/header.jpg?t=1789493041",
         "added_date": "2026-09-30T21:04:51.753868+00:00",
-        "updated_date": "2026-12-06T20:52:01.142713+00:00"
+        "updated_date": "2026-12-07T03:16:03.163016+00:00"
     },
     {
         "appid": "1624210",
@@ -861770,7 +861770,7 @@
         "appid": "1636850",
         "name": "CYBRID",
         "added_date": "2025-10-30T17:53:11.912980+00:00",
-        "updated_date": "2026-12-02T06:07:49.220171+00:00",
+        "updated_date": "2026-12-06T23:54:46.869033+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -873142,7 +873142,7 @@
         "appid": "1668870",
         "name": "Nature and Girls",
         "added_date": "2025-10-16T10:05:49.073231+00:00",
-        "updated_date": "2026-12-06T17:28:59.121885+00:00",
+        "updated_date": "2026-12-06T23:55:31.870052+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -880225,7 +880225,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686230/0af62145e9929482bc43fe15f79791b8320ae542/header.jpg?t=1793639498",
         "added_date": "2026-11-05T18:20:39.966978+00:00",
-        "updated_date": "2026-12-06T19:08:15.452807+00:00"
+        "updated_date": "2026-12-07T01:33:02.477820+00:00"
     },
     {
         "appid": "1686290",
@@ -895072,7 +895072,7 @@
         "appid": "1726190",
         "name": "No Straight Roads: Encore Edition",
         "added_date": "2025-06-27T02:34:02.330760+00:00",
-        "updated_date": "2026-12-06T17:30:29.125561+00:00",
+        "updated_date": "2026-12-06T23:57:16.877747+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -923104,7 +923104,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1793379393",
         "added_date": "2026-10-30T21:55:44.486269+00:00",
-        "updated_date": "2026-12-06T22:13:01.486983+00:00"
+        "updated_date": "2026-12-07T04:36:18.446443+00:00"
     },
     {
         "appid": "1799850",
@@ -923326,7 +923326,7 @@
         "appid": "1800940",
         "name": "The Enjenir",
         "added_date": "2025-06-27T02:33:12.329668+00:00",
-        "updated_date": "2026-12-06T20:52:01.142713+00:00",
+        "updated_date": "2026-12-07T03:16:18.163556+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -941484,7 +941484,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848460/header.jpg?t=1671903264",
         "added_date": "2026-07-21T23:55:04.461847+00:00",
-        "updated_date": "2026-12-05T22:39:38.952580+00:00"
+        "updated_date": "2026-12-07T01:33:17.479114+00:00"
     },
     {
         "appid": "1848520",
@@ -950167,7 +950167,7 @@
         "appid": "1876590",
         "name": "I Am Your Beast",
         "added_date": "2025-07-18T05:54:53.449073+00:00",
-        "updated_date": "2026-12-06T21:38:31.368774+00:00",
+        "updated_date": "2026-12-07T04:02:03.318181+00:00",
         "type": "Game",
         "tags": [
             "Action"
@@ -977814,7 +977814,7 @@
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1947910/header.jpg",
         "added_date": "2026-04-19T14:34:16.012771+00:00",
-        "updated_date": "2026-12-06T11:30:57.451471+00:00"
+        "updated_date": "2026-12-07T00:28:32.254381+00:00"
     },
     {
         "appid": "1947930",
@@ -999805,7 +999805,7 @@
         "appid": "2012320",
         "name": "Parallel Experiment",
         "added_date": "2025-10-17T12:12:05.912671+00:00",
-        "updated_date": "2026-12-06T09:51:11.999019+00:00",
+        "updated_date": "2026-12-07T00:28:47.254809+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1016006,7 +1016006,7 @@
         "appid": "2078450",
         "name": "Warhammer 40,000: Speed Freeks",
         "added_date": "2025-10-20T09:45:59.136082+00:00",
-        "updated_date": "2026-12-06T19:08:30.452748+00:00",
+        "updated_date": "2026-12-07T01:33:17.479114+00:00",
         "type": "Game",
         "tags": [
             "Racing"
@@ -1017401,7 +1017401,7 @@
         "appid": "2083160",
         "name": "Disfigure",
         "added_date": "2025-10-11T07:29:35.360998+00:00",
-        "updated_date": "2026-12-06T21:38:31.368774+00:00",
+        "updated_date": "2026-12-07T04:02:18.319913+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -1030573,7 +1030573,7 @@
         "appid": "2123640",
         "name": "Hollowbody",
         "added_date": "2025-06-27T02:31:29.633493+00:00",
-        "updated_date": "2026-12-06T17:56:59.519371+00:00",
+        "updated_date": "2026-12-07T00:30:32.259684+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1065033,7 +1065033,7 @@
         "appid": "2235020",
         "name": "Contra: Operation Galuga",
         "added_date": "2025-06-27T02:34:01.100757+00:00",
-        "updated_date": "2026-12-06T20:16:45.701866+00:00",
+        "updated_date": "2026-12-07T02:43:18.042631+00:00",
         "type": "Game",
         "tags": [
             "Action"
@@ -1082621,7 +1082621,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2292160/header.jpg?t=1781079592",
         "added_date": "2026-06-13T01:12:06.624974+00:00",
-        "updated_date": "2026-12-06T10:22:57.106547+00:00"
+        "updated_date": "2026-12-07T01:33:32.479388+00:00"
     },
     {
         "appid": "2292180",
@@ -1091012,7 +1091012,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2320980/header.jpg?t=1793732506",
         "added_date": "2026-11-03T20:03:30.823198+00:00",
-        "updated_date": "2026-12-06T18:33:15.229623+00:00"
+        "updated_date": "2026-12-07T00:59:32.360381+00:00"
     },
     {
         "appid": "2320990",
@@ -1096166,7 +1096166,7 @@
         "appid": "2338000",
         "name": "Brothel Simulator II \ud83d\udc8b",
         "added_date": "2025-06-27T02:34:20.282793+00:00",
-        "updated_date": "2026-12-02T15:50:41.007321+00:00",
+        "updated_date": "2026-12-07T01:33:32.479388+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -1097311,7 +1097311,7 @@
         "appid": "2342150",
         "name": "Folk Hero",
         "added_date": "2025-06-27T02:33:23.897689+00:00",
-        "updated_date": "2026-12-02T13:09:39.723322+00:00",
+        "updated_date": "2026-12-07T01:33:32.479388+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -1100188,7 +1100188,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352130/header.jpg?t=1744745704",
         "added_date": "2026-10-01T02:57:46.209378+00:00",
-        "updated_date": "2026-12-06T20:17:00.895835+00:00"
+        "updated_date": "2026-12-07T02:43:18.042631+00:00"
     },
     {
         "appid": "2352250",
@@ -1110750,7 +1110750,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2384130/4786de670603ac81a901e566cfaa6be337df9b73/header.jpg?t=1775247467",
         "added_date": "2026-09-06T20:47:32.921930+00:00",
-        "updated_date": "2026-12-06T20:17:00.895835+00:00"
+        "updated_date": "2026-12-07T02:43:33.043117+00:00"
     },
     {
         "appid": "2384200",
@@ -1119809,7 +1119809,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413920/73f8455875f09ef6939d1f013f5192643ed23f34/header.jpg?t=1769173317",
         "added_date": "2026-09-06T20:45:40.659330+00:00",
-        "updated_date": "2026-12-06T20:17:00.895835+00:00"
+        "updated_date": "2026-12-07T02:43:33.043117+00:00"
     },
     {
         "appid": "2413950",
@@ -1119833,7 +1119833,7 @@
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2413950/header.jpg",
         "added_date": "2026-04-10T15:18:15.911868+00:00",
-        "updated_date": "2026-12-06T19:08:45.454219+00:00"
+        "updated_date": "2026-12-07T01:33:47.480287+00:00"
     },
     {
         "appid": "2414010",
@@ -1133520,7 +1133520,7 @@
         "appid": "2458210",
         "name": "Tamer Vale",
         "added_date": "2025-06-27T02:32:48.494626+00:00",
-        "updated_date": "2026-12-06T19:43:00.576890+00:00",
+        "updated_date": "2026-12-07T02:08:02.906906+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1144483,7 +1144483,7 @@
         "appid": "2495100",
         "name": "Hello Kitty Island Adventure",
         "added_date": "2025-09-20T06:27:22.148649+00:00",
-        "updated_date": "2026-12-06T18:02:29.538249+00:00",
+        "updated_date": "2026-12-07T00:41:02.294026+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -1151619,7 +1151619,7 @@
         "nsfw": true,
         "drm": false,
         "added_date": "2026-02-01T17:56:13.392685+00:00",
-        "updated_date": "2026-12-06T20:52:16.143423+00:00",
+        "updated_date": "2026-12-07T03:16:33.164940+00:00",
         "dlc": {
             "4589900": {
                 "name": "Loverse Soundtrack \ud83d\udd1e[ADULT NSFW]",
@@ -1152548,7 +1152548,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/6d05ab4b41ac7fc89896b9ae03a79e7fb9f9177b/header_alt_assets_0.jpg?t=1784195031",
         "added_date": "2026-07-16T12:13:47.060563+00:00",
-        "updated_date": "2026-12-06T21:38:31.368774+00:00"
+        "updated_date": "2026-12-07T04:02:18.319913+00:00"
     },
     {
         "appid": "2524890",
@@ -1153232,7 +1153232,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527160/b46833d5d59844beeed423eba57017414582f6d3/header.jpg?t=1784309650",
         "added_date": "2026-07-18T19:12:04.048035+00:00",
-        "updated_date": "2026-12-06T10:23:12.107068+00:00"
+        "updated_date": "2026-12-07T00:06:16.906969+00:00"
     },
     {
         "appid": "2527190",
@@ -1167094,7 +1167094,7 @@
         "appid": "2578240",
         "name": "\u5fa9\u7526\u4e4b\u5cf6\uff1a\u611b\u8207\u52dd\u5229",
         "added_date": "2025-10-16T04:42:09.071723+00:00",
-        "updated_date": "2026-12-06T21:38:31.368774+00:00",
+        "updated_date": "2026-12-07T04:02:18.319913+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -1169311,7 +1169311,7 @@
         "appid": "2586650",
         "name": "Winning Post 10 2024",
         "added_date": "2025-06-27T02:32:47.666624+00:00",
-        "updated_date": "2026-12-06T11:37:57.479187+00:00",
+        "updated_date": "2026-12-07T00:43:02.300504+00:00",
         "type": "Game",
         "tags": [
             "Racing",
@@ -1176021,7 +1176021,7 @@
         "appid": "2610080",
         "name": "My Pleasure - Season 3",
         "added_date": "2025-06-27T02:34:58.628867+00:00",
-        "updated_date": "2026-12-06T16:18:13.722560+00:00",
+        "updated_date": "2026-12-07T00:59:47.361526+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1183807,7 +1183807,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1788494549",
         "added_date": "2026-09-04T07:23:29.992552+00:00",
-        "updated_date": "2026-12-06T20:52:31.144055+00:00"
+        "updated_date": "2026-12-07T03:16:48.165459+00:00"
     },
     {
         "appid": "2638900",
@@ -1185553,7 +1185553,7 @@
         "appid": "2644620",
         "name": "The Backrooms: Escape",
         "added_date": "2025-06-27T02:34:14.898783+00:00",
-        "updated_date": "2026-12-06T20:17:00.895835+00:00",
+        "updated_date": "2026-12-07T02:43:33.043117+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1187440,7 +1187440,7 @@
         "appid": "2652000",
         "name": "The Jackbox Naughty Pack",
         "added_date": "2025-06-27T02:32:59.513645+00:00",
-        "updated_date": "2026-12-06T18:33:30.229830+00:00",
+        "updated_date": "2026-12-07T00:59:47.361526+00:00",
         "type": "Game",
         "tags": [
             "Casual"
@@ -1188949,7 +1188949,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2657560/5dee760cc2ea1c22a0891a11161de812b8417867/header.jpg?t=1786671645",
         "added_date": "2026-08-19T21:38:37.326409+00:00",
-        "updated_date": "2026-12-06T20:17:00.895835+00:00"
+        "updated_date": "2026-12-07T02:43:33.043117+00:00"
     },
     {
         "appid": "2657600",
@@ -1199930,7 +1199930,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2697940/2b50769aaa2d06f460a5e2ef6ef13ca9ed88305d/header.jpg?t=1784002409",
         "added_date": "2026-07-17T05:40:52.016565+00:00",
-        "updated_date": "2026-12-06T18:04:29.545691+00:00"
+        "updated_date": "2026-12-07T00:46:02.311920+00:00"
     },
     {
         "appid": "2697980",
@@ -1225053,7 +1225053,7 @@
         "appid": "2789810",
         "name": "Bingle Bingle",
         "added_date": "2025-06-27T02:32:54.311897+00:00",
-        "updated_date": "2026-12-06T16:18:43.725058+00:00",
+        "updated_date": "2026-12-07T00:48:02.319671+00:00",
         "type": "Game",
         "tags": [
             "Indie",
@@ -1226154,7 +1226154,7 @@
         "nsfw": false,
         "drm": false,
         "added_date": "2026-01-23T07:25:28.586893+00:00",
-        "updated_date": "2026-12-06T17:35:29.144494+00:00",
+        "updated_date": "2026-12-07T00:06:31.906995+00:00",
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2794590/header.jpg"
     },
@@ -1234592,7 +1234592,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825860/05f1db0ecea4914621f13ebaa81710e505de2c6b/header.jpg?t=1787235451",
         "added_date": "2026-08-24T00:58:19.762679+00:00",
-        "updated_date": "2026-12-06T19:43:00.576890+00:00"
+        "updated_date": "2026-12-07T04:36:33.447606+00:00"
     },
     {
         "appid": "2825870",
@@ -1238100,7 +1238100,7 @@
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2840470/header.jpg",
         "added_date": "2026-04-24T18:50:19.224923+00:00",
-        "updated_date": "2026-12-06T21:38:46.369641+00:00"
+        "updated_date": "2026-12-07T04:02:18.319913+00:00"
     },
     {
         "appid": "2840480",
@@ -1259567,7 +1259567,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2927510/header.jpg?t=1779924039",
         "added_date": "2026-09-14T01:11:42.633469+00:00",
-        "updated_date": "2026-12-06T08:02:26.579173+00:00"
+        "updated_date": "2026-12-07T02:08:32.908502+00:00"
     },
     {
         "appid": "2927600",
@@ -1261066,7 +1261066,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932150/cec5b5d65b729157864f7286eb668059f4b35027/header.jpg?t=1779873738",
         "added_date": "2026-05-28T13:19:47.121742+00:00",
-        "updated_date": "2026-12-06T01:39:54.638161+00:00"
+        "updated_date": "2026-12-07T03:17:03.165973+00:00"
     },
     {
         "appid": "2932310",
@@ -1305295,7 +1305295,7 @@
         "appid": "3114500",
         "name": "Cumrooms",
         "added_date": "2025-08-08T07:19:32.199350+00:00",
-        "updated_date": "2026-12-04T12:53:37.486889+00:00",
+        "updated_date": "2026-12-07T01:34:17.482807+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1323003,7 +1323003,7 @@
         "appid": "3194360",
         "name": "Formula Legends",
         "added_date": "2025-10-24T04:21:01.144594+00:00",
-        "updated_date": "2026-11-13T22:22:15.478371+00:00",
+        "updated_date": "2026-12-07T01:01:17.364033+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -1324328,7 +1324328,7 @@
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3199360/header.jpg",
         "added_date": "2026-04-12T23:31:28.780951+00:00",
-        "updated_date": "2026-12-06T19:09:00.454846+00:00"
+        "updated_date": "2026-12-07T02:08:32.908502+00:00"
     },
     {
         "appid": "3199390",
@@ -1329345,7 +1329345,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/a5131aa4b84d04a55e3b9c561d7c886cc22bbe1c/header.jpg?t=1791804561",
         "added_date": "2026-10-13T17:31:50.600728+00:00",
-        "updated_date": "2026-12-06T19:43:15.578756+00:00"
+        "updated_date": "2026-12-07T02:08:47.909542+00:00"
     },
     {
         "appid": "3219140",
@@ -1337038,7 +1337038,7 @@
         "appid": "3256020",
         "name": "Electrician Simulator VR",
         "added_date": "2025-07-16T15:23:56.163598+00:00",
-        "updated_date": "2026-12-06T18:07:14.852381+00:00",
+        "updated_date": "2026-12-07T00:51:17.330906+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1337829,7 +1337829,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/710da43babb2043f9f6ad0e50023e31167d94708/header.jpg?t=1788534743",
         "added_date": "2026-10-22T22:51:17.897700+00:00",
-        "updated_date": "2026-12-06T18:35:30.236362+00:00"
+        "updated_date": "2026-12-07T01:01:32.364938+00:00"
     },
     {
         "appid": "3259820",
@@ -1338733,7 +1338733,7 @@
         "appid": "3264050",
         "name": "IN THE FACADE WE TRUST\u2122",
         "added_date": "2025-07-16T15:13:47.308762+00:00",
-        "updated_date": "2026-12-06T22:13:16.487334+00:00",
+        "updated_date": "2026-12-07T04:36:33.447606+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1339135,7 +1339135,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3265290/ee8634572c3db5dc110a803e227b4af638fd98ca/header.jpg?t=1785410589",
         "added_date": "2026-08-19T21:41:33.325663+00:00",
-        "updated_date": "2026-12-06T20:52:46.205844+00:00"
+        "updated_date": "2026-12-07T03:17:18.166435+00:00"
     },
     {
         "appid": "3265350",
@@ -1349562,7 +1349562,7 @@
         "appid": "3320410",
         "name": "Thot on Trial",
         "added_date": "2025-08-19T20:45:50.859775+00:00",
-        "updated_date": "2026-12-06T01:05:24.514304+00:00",
+        "updated_date": "2026-12-07T03:17:18.166435+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1364721,7 +1364721,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3401570/c2e43c1a25bb5e56a76cb6da6b018d720f9868d8/header.jpg?t=1793693298",
         "added_date": "2026-11-05T20:21:33.613448+00:00",
-        "updated_date": "2026-12-06T10:23:57.109136+00:00"
+        "updated_date": "2026-12-07T01:34:17.482807+00:00"
     },
     {
         "appid": "3401830",
@@ -1366751,7 +1366751,7 @@
         ],
         "nsfw": true,
         "added_date": "2026-01-05T01:52:28.254938+00:00",
-        "updated_date": "2026-12-06T01:05:24.514304+00:00",
+        "updated_date": "2026-12-07T03:17:18.166435+00:00",
         "drm": false,
         "dlc": {
             "4234740": {
@@ -1367067,7 +1367067,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3413800/4402ae5d305a262d89943ad0843647ce680d2ddf/header.jpg?t=1785521613",
         "added_date": "2026-08-03T23:03:25.973555+00:00",
-        "updated_date": "2026-12-06T19:09:15.455663+00:00"
+        "updated_date": "2026-12-07T03:17:18.166435+00:00"
     },
     {
         "appid": "3413810",
@@ -1369460,7 +1369460,7 @@
         "appid": "3427620",
         "name": "Locked in Temptation",
         "added_date": "2025-07-16T09:55:26.599641+00:00",
-        "updated_date": "2026-12-05T23:52:39.209235+00:00",
+        "updated_date": "2026-12-07T03:17:18.166435+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1373180,7 +1373180,7 @@
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3446240/header.jpg",
         "added_date": "2026-04-10T20:05:20.349158+00:00",
-        "updated_date": "2026-12-06T11:41:42.494040+00:00"
+        "updated_date": "2026-12-07T00:06:31.906995+00:00"
     },
     {
         "appid": "3446420",
@@ -1388020,7 +1388020,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3542380/2cc0e31c523733d3805ce1733215f82f0b4a05b8/header.jpg?t=1779267089",
         "added_date": "2026-05-24T14:42:56.336166+00:00",
-        "updated_date": "2026-12-06T20:17:00.895835+00:00"
+        "updated_date": "2026-12-07T02:43:48.043558+00:00"
     },
     {
         "appid": "3542420",
@@ -1393014,7 +1393014,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3578240/3023123180cbd7e54f011b11a2bce88f55f94a45/header.jpg?t=1788629112",
         "added_date": "2026-10-08T07:22:48.187082+00:00",
-        "updated_date": "2026-12-06T19:09:15.455663+00:00"
+        "updated_date": "2026-12-07T01:34:32.482551+00:00"
     },
     {
         "appid": "3578290",
@@ -1393358,7 +1393358,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3581230/72723670e61f2e3c107ec8f34a4acb06a7e8db20/header.jpg?t=1793678096",
         "added_date": "2026-11-04T23:51:09.714779+00:00",
-        "updated_date": "2026-12-06T19:09:15.455663+00:00"
+        "updated_date": "2026-12-07T01:34:32.482551+00:00"
     },
     {
         "appid": "3581680",
@@ -1396075,7 +1396075,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3601800/ecde8f7e5544cd2cf26a32334612ef5c029c503f/header.jpg?t=1777939056",
         "added_date": "2026-05-08T04:41:15.883282+00:00",
-        "updated_date": "2026-12-06T20:17:00.895835+00:00"
+        "updated_date": "2026-12-07T02:43:48.043558+00:00"
     },
     {
         "appid": "3601840",
@@ -1400415,7 +1400415,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3635490/c86017ef3d45cb00c4ffda288f879e4f39196915/header_alt_assets_0.jpg?t=1790163172",
         "added_date": "2026-09-29T17:10:55.390307+00:00",
-        "updated_date": "2026-12-06T20:17:16.025759+00:00"
+        "updated_date": "2026-12-07T02:43:48.043558+00:00"
     },
     {
         "appid": "3635710",
@@ -1407683,7 +1407683,7 @@
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3690030/header.jpg",
         "added_date": "2026-04-30T21:54:05.933469+00:00",
-        "updated_date": "2026-12-06T20:17:16.025759+00:00"
+        "updated_date": "2026-12-07T02:44:03.045528+00:00"
     },
     {
         "appid": "3690230",
@@ -1423372,7 +1423372,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3831210/bb26cc5b2cba775ed57f415a537822d84144fa66/header.jpg?t=1790168453",
         "added_date": "2026-09-24T12:07:55.483938+00:00",
-        "updated_date": "2026-12-06T20:17:16.025759+00:00"
+        "updated_date": "2026-12-07T02:44:03.045528+00:00"
     },
     {
         "appid": "3831510",
@@ -1425821,7 +1425821,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3854420/854f105b941207aef77e3bbd598957edfb475220/header.jpg?t=1787580008",
         "added_date": "2026-08-25T13:58:18.032940+00:00",
-        "updated_date": "2026-11-12T08:27:26.778942+00:00"
+        "updated_date": "2026-12-07T01:04:02.371401+00:00"
     },
     {
         "appid": "3854520",
@@ -1426019,7 +1426019,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3855940/c6a933474fcea58aef6f74010fbaf77d03fe5ecf/header.jpg?t=1793346039",
         "added_date": "2026-11-01T00:59:31.992913+00:00",
-        "updated_date": "2026-12-06T17:35:44.145265+00:00"
+        "updated_date": "2026-12-07T00:06:31.906995+00:00"
     },
     {
         "appid": "3855990",
@@ -1427160,7 +1427160,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3864450/070bb3c075bf777d70607023befa9ff1fc375e96/header.jpg?t=1781276320",
         "added_date": "2026-06-18T06:20:41.545466+00:00",
-        "updated_date": "2026-12-06T20:17:16.025759+00:00"
+        "updated_date": "2026-12-07T02:44:03.045528+00:00"
     },
     {
         "appid": "3864860",
@@ -1429440,7 +1429440,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886200/fcbd7b23a478bae6929c28bbf569861b43e2cd14/header_alt_assets_1.jpg?t=1789044844",
         "added_date": "2026-09-12T21:26:51.105551+00:00",
-        "updated_date": "2026-12-06T18:07:29.852950+00:00"
+        "updated_date": "2026-12-07T00:51:32.332220+00:00"
     },
     {
         "appid": "3886210",
@@ -1431897,7 +1431897,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3912370/bbbe2228dd53f2bda5081949fca1b8fc2b3457d6/header.jpg?t=1778106060",
         "added_date": "2026-09-06T20:46:25.200618+00:00",
-        "updated_date": "2026-12-06T20:17:16.025759+00:00"
+        "updated_date": "2026-12-07T02:44:03.045528+00:00"
     },
     {
         "appid": "3913140",
@@ -1437361,7 +1437361,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3962840/3c65eb84f61b22b2dc4f68715a9f7b478206ce75/header.jpg?t=1789136668",
         "added_date": "2026-09-13T09:41:16.133244+00:00",
-        "updated_date": "2026-12-05T23:52:39.209235+00:00"
+        "updated_date": "2026-12-07T03:17:48.169044+00:00"
     },
     {
         "appid": "3962970",
@@ -1437617,7 +1437617,7 @@
         "nsfw": true,
         "drm": false,
         "added_date": "2026-02-04T14:38:19.498620+00:00",
-        "updated_date": "2026-11-01T17:21:17.917416+00:00",
+        "updated_date": "2026-12-07T01:34:47.482888+00:00",
         "dlc": {
             "4544300": {
                 "name": "The Dead Thread - Survivor Pack",
@@ -1439710,7 +1439710,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989960/7cf40cfaff04f6a192df76a81d9f38463b73c50e/header.jpg?t=1781193760",
         "added_date": "2026-06-14T05:08:11.035282+00:00",
-        "updated_date": "2026-12-06T18:38:45.352281+00:00"
+        "updated_date": "2026-12-07T01:04:32.373064+00:00"
     },
     {
         "appid": "3989970",
@@ -1440949,7 +1440949,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4005220/98d32d9ab357f11b3313cb090823309089e25997/header.jpg?t=1787230854",
         "added_date": "2026-09-04T04:01:45.765924+00:00",
-        "updated_date": "2026-12-06T20:17:16.025759+00:00"
+        "updated_date": "2026-12-07T02:44:03.045528+00:00"
     },
     {
         "appid": "4005300",
@@ -1441502,7 +1441502,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4013510/945698075b3eaeb855fc1ca58d05711cc6017165/header.jpg?t=1789346794",
         "added_date": "2026-09-19T04:23:38.876631+00:00",
-        "updated_date": "2026-12-06T20:17:16.025759+00:00"
+        "updated_date": "2026-12-07T02:44:18.047171+00:00"
     },
     {
         "appid": "4013530",
@@ -1442551,7 +1442551,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4026250/066d9c477e4883dd31e5db4d3b0236a3c70cec3f/header.jpg?t=1787223275",
         "added_date": "2026-08-25T17:35:28.267559+00:00",
-        "updated_date": "2026-12-06T20:17:16.025759+00:00"
+        "updated_date": "2026-12-07T02:44:18.047171+00:00"
     },
     {
         "appid": "4026480",
@@ -1442853,7 +1442853,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4031360/a93ee9a743273820505f8a577a84c771eeabffb5/header.jpg?t=1777840689",
         "added_date": "2026-05-13T11:32:44.763685+00:00",
-        "updated_date": "2026-12-06T05:38:55.587590+00:00"
+        "updated_date": "2026-12-07T01:34:47.482888+00:00"
     },
     {
         "appid": "4031460",
@@ -1444985,7 +1444985,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4064510/60fb8a75026cf12766973a335f00dc360b30b61b/header.jpg?t=1781535415",
         "added_date": "2026-06-17T17:34:34.328684+00:00",
-        "updated_date": "2026-12-06T18:07:29.852950+00:00"
+        "updated_date": "2026-12-07T00:51:32.332220+00:00"
     },
     {
         "appid": "4064600",
@@ -1448320,7 +1448320,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4117730/ccd8b7d36d3c19cbc998df4c87f48e5c0a0ca8be/header.jpg?t=1789439969",
         "added_date": "2026-09-23T04:21:19.517906+00:00",
-        "updated_date": "2026-12-06T20:17:31.026780+00:00"
+        "updated_date": "2026-12-07T02:44:18.047171+00:00"
     },
     {
         "appid": "4118220",
@@ -1450083,7 +1450083,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4135050/c630bc2da6e40fc5d1d40c2e575b5fa124efeb3a/header.jpg?t=1795411313",
         "added_date": "2026-12-02T04:40:32.144490+00:00",
-        "updated_date": "2026-12-06T22:13:31.487579+00:00"
+        "updated_date": "2026-12-07T04:36:48.448183+00:00"
     },
     {
         "appid": "4135750",
@@ -1452783,7 +1452783,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4146760/014c9caa40fc0043deef5e238ee1f6e94afbb7bd/header.jpg?t=1790182851",
         "added_date": "2026-09-26T01:33:32.132409+00:00",
-        "updated_date": "2026-12-06T21:38:46.369641+00:00"
+        "updated_date": "2026-12-07T04:02:18.319913+00:00"
     },
     {
         "appid": "4147110",
@@ -1452835,7 +1452835,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4147190/89aaf02dd370968e73c08a9bf6651ca33de6d2a1/header.jpg?t=1787230228",
         "added_date": "2026-08-25T02:46:17.235437+00:00",
-        "updated_date": "2026-12-06T20:17:31.026780+00:00"
+        "updated_date": "2026-12-07T02:44:18.047171+00:00"
     },
     {
         "appid": "4147380",
@@ -1453870,7 +1453870,7 @@
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/4160210/header.jpg",
         "added_date": "2026-03-27T01:21:25.616565+00:00",
-        "updated_date": "2026-12-06T22:13:31.487579+00:00"
+        "updated_date": "2026-12-07T04:36:48.448183+00:00"
     },
     {
         "appid": "4160290",
@@ -1459778,7 +1459778,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246860/b1f54a2f84a5b3a63043cbdc9e5421a2dee99407/header_alt_assets_2.jpg?t=1787844039",
         "added_date": "2026-09-04T04:03:26.166759+00:00",
-        "updated_date": "2026-12-06T20:17:31.026780+00:00"
+        "updated_date": "2026-12-07T02:44:18.047171+00:00"
     },
     {
         "appid": "4246910",
@@ -1462043,7 +1462043,7 @@
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/4280100/header.jpg",
         "added_date": "2026-04-11T05:22:22.258543+00:00",
-        "updated_date": "2026-11-16T18:22:13.947724+00:00"
+        "updated_date": "2026-12-07T00:51:32.332220+00:00"
     },
     {
         "appid": "4280130",
@@ -1463168,7 +1463168,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4293850/749eb81224e79db5a840d56660af154df62481ae/header_alt_assets_0.jpg?t=1781265621",
         "added_date": "2026-06-13T21:31:21.901785+00:00",
-        "updated_date": "2026-11-26T19:58:38.776920+00:00"
+        "updated_date": "2026-12-07T00:51:32.332220+00:00"
     },
     {
         "appid": "4294490",
@@ -1472296,7 +1472296,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4500270/640783e903a50b6273350274be1f7044a86e093c/header.jpg?t=1780789365",
         "added_date": "2026-06-09T11:40:54.980014+00:00",
-        "updated_date": "2026-12-06T19:09:30.456732+00:00"
+        "updated_date": "2026-12-07T02:09:02.910567+00:00"
     },
     {
         "appid": "4501210",
@@ -1473494,7 +1473494,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4521650/356c421629853f15b63e8abc80b05940d365982d/header_alt_assets_0.jpg?t=1794404628",
         "added_date": "2026-11-16T19:54:00.561096+00:00",
-        "updated_date": "2026-12-06T17:35:44.145265+00:00"
+        "updated_date": "2026-12-07T00:06:31.906995+00:00"
     },
     {
         "appid": "4521680",
@@ -1473923,7 +1473923,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530240/84c2cd20f19aa8263b7ccdf8057c00c51ea41060/header.jpg?t=1789205300",
         "added_date": "2026-09-18T18:16:34.113965+00:00",
-        "updated_date": "2026-12-06T18:07:44.853485+00:00"
+        "updated_date": "2026-12-07T00:51:32.332220+00:00"
     },
     {
         "appid": "4530370",
@@ -1474553,6 +1474553,22 @@
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/c2104ff0ffa50786d50e03c4344db53fcff7bbd7/header.jpg?t=1796286038",
         "added_date": "2026-12-03T17:50:36.153251+00:00",
         "updated_date": "2026-12-03T17:50:36.153251+00:00"
+    },
+    {
+        "appid": "4544470",
+        "name": "veadotube",
+        "type": "game",
+        "tags": [
+            "Indie",
+            "Animation & Modeling",
+            "Video Production"
+        ],
+        "nsfw": false,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544470/cdc6669a8dc60dd5cf9685f651ef8008a2fc95b5/header.jpg?t=1796397530",
+        "added_date": "2026-12-07T04:26:39.517241+00:00",
+        "updated_date": "2026-12-07T04:26:39.517241+00:00"
     },
     {
         "appid": "4546050",
@@ -1477250,7 +1477266,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4607690/61c428e573a2bd53ce25988bf4f2cc3772ad223c/header.jpg?t=1788181219",
         "added_date": "2026-09-04T04:06:31.687375+00:00",
-        "updated_date": "2026-10-27T17:57:31.438242+00:00"
+        "updated_date": "2026-12-07T01:06:47.381454+00:00"
     },
     {
         "appid": "4608160",
@@ -1478318,7 +1478334,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634570/4fb959f970ef25641a75a13352a0de94fc25493d/header.jpg?t=1795133531",
         "added_date": "2026-11-25T21:16:41.668520+00:00",
-        "updated_date": "2026-12-05T18:35:37.932342+00:00"
+        "updated_date": "2026-12-07T04:02:18.319913+00:00"
     },
     {
         "appid": "4635290",
@@ -1478852,7 +1478868,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4651910/a1f059c3fd7128577dc09eef0005081d1f4c87b2/header.jpg?t=1789523945",
         "added_date": "2026-09-27T07:46:33.019263+00:00",
-        "updated_date": "2026-12-06T19:43:45.580972+00:00"
+        "updated_date": "2026-12-07T02:09:02.910567+00:00"
     },
     {
         "appid": "4651940",
@@ -1480317,7 +1480333,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4680930/09bac78bf3307c5f49025e2ae60132f6ad5f53af/header.jpg?t=1782722252",
         "added_date": "2026-07-18T10:03:08.638838+00:00",
-        "updated_date": "2026-12-06T20:53:01.206591+00:00"
+        "updated_date": "2026-12-07T03:17:48.169044+00:00"
     },
     {
         "appid": "4681200",
@@ -1483004,7 +1483020,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782240/05bf3e700173e4b1aedd9fdf1ee8151b68b6f048/header.jpg?t=1794822715",
         "added_date": "2026-11-28T16:54:50.795548+00:00",
-        "updated_date": "2026-12-06T18:40:00.356718+00:00"
+        "updated_date": "2026-12-07T01:06:47.381454+00:00"
     },
     {
         "appid": "4782460",
@@ -1483676,7 +1483692,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811080/ab006dbf06247bc3e6701e9ef3b7d912826eee37/header.jpg?t=1795197055",
         "added_date": "2026-11-29T16:39:56.743156+00:00",
-        "updated_date": "2026-12-06T18:40:15.357106+00:00"
+        "updated_date": "2026-12-07T01:06:47.381454+00:00"
     },
     {
         "appid": "4813880",
@@ -1483733,7 +1483749,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815880/780a9294687da55263329df483abcfa01ab412d5/header.jpg?t=1793373434",
         "added_date": "2026-11-28T16:54:43.930689+00:00",
-        "updated_date": "2026-12-06T17:35:44.145265+00:00"
+        "updated_date": "2026-12-07T00:06:31.906995+00:00"
     },
     {
         "appid": "4818220",
@@ -1484458,7 +1484474,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4860340/992d309b682c8ab0440211ced692f7e10d80f253/header.jpg?t=1791190186",
         "added_date": "2026-10-08T03:59:08.403365+00:00",
-        "updated_date": "2026-12-02T06:46:37.381709+00:00"
+        "updated_date": "2026-12-07T03:17:48.169044+00:00"
     },
     {
         "appid": "4860880",
@@ -1488400,7 +1488416,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119400/fbeae6072b2700f617fb48ca1b2d5e519af17433/header.jpg?t=1793871849",
         "added_date": "2026-11-05T21:53:34.204821+00:00",
-        "updated_date": "2026-12-06T19:37:00.556503+00:00"
+        "updated_date": "2026-12-07T02:09:17.911935+00:00"
     },
     {
         "appid": "5120650",
@@ -1488461,7 +1488477,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123310/376567dbc0381380b9c83925ded357548e6c33d5/header.jpg?t=1796318176",
         "added_date": "2026-12-06T17:32:23.143370+00:00",
-        "updated_date": "2026-12-06T17:32:23.143370+00:00"
+        "updated_date": "2026-12-07T00:06:46.908004+00:00"
     },
     {
         "appid": "5125130",
@@ -1488917,7 +1488933,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178270/f647e4d767063f43688d2ec8311e3c396458dc5c/header.jpg?t=1796392850",
         "added_date": "2026-12-06T17:32:20.839141+00:00",
-        "updated_date": "2026-12-06T17:32:20.839141+00:00"
+        "updated_date": "2026-12-07T00:06:46.908004+00:00"
     },
     {
         "appid": "5179520",
@@ -1490215,7 +1490231,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343650/7712d501d44766d720b92d47781bd3dab1786c18/header.jpg?t=1796130460",
         "added_date": "2026-12-03T09:42:45.903346+00:00",
-        "updated_date": "2026-12-06T20:53:01.206591+00:00"
+        "updated_date": "2026-12-07T03:17:48.169044+00:00"
     },
     {
         "appid": "5345490",
