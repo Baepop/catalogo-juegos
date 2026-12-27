@@ -109331,7 +109331,7 @@
         "appid": "282800",
         "name": "100% Orange Juice",
         "added_date": "2025-06-27T02:34:25.647803+00:00",
-        "updated_date": "2026-12-22T00:53:44.428260+00:00",
+        "updated_date": "2026-12-27T07:53:48.344313+00:00",
         "type": "Game",
         "tags": [
             "Indie",
@@ -146274,7 +146274,7 @@
         "appid": "331670",
         "name": "The Jackbox Party Pack",
         "added_date": "2025-06-27T02:32:39.931611+00:00",
-        "updated_date": "2026-11-13T13:13:57.292082+00:00",
+        "updated_date": "2026-12-27T10:20:49.094956+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -207288,7 +207288,7 @@
         "appid": "397460",
         "name": "The Jackbox Party Pack 2",
         "added_date": "2025-06-27T02:34:40.375831+00:00",
-        "updated_date": "2026-11-13T15:30:58.085739+00:00",
+        "updated_date": "2026-12-27T10:20:49.094956+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -231883,7 +231883,7 @@
         "appid": "434170",
         "name": "The Jackbox Party Pack 3",
         "added_date": "2025-06-27T02:34:20.147793+00:00",
-        "updated_date": "2026-11-13T13:14:42.295052+00:00",
+        "updated_date": "2026-12-27T10:20:49.094956+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -254359,7 +254359,7 @@
         "appid": "463530",
         "name": "Empires of the Undergrowth",
         "added_date": "2025-08-04T18:36:21.760812+00:00",
-        "updated_date": "2026-12-26T00:03:22.782608+00:00",
+        "updated_date": "2026-12-27T10:58:34.392703+00:00",
         "type": "Game",
         "tags": [
             "Simulation",
@@ -334712,7 +334712,7 @@
         "appid": "589870",
         "name": "Learn to Fly 3",
         "added_date": "2025-10-12T12:47:35.480271+00:00",
-        "updated_date": "2026-12-23T06:57:29.046812+00:00",
+        "updated_date": "2026-12-27T12:10:49.860903+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -345980,7 +345980,7 @@
         "appid": "610180",
         "name": "The Jackbox Party Pack 4",
         "added_date": "2025-06-27T02:32:18.860574+00:00",
-        "updated_date": "2026-11-13T13:16:12.300050+00:00",
+        "updated_date": "2026-12-27T10:20:49.094956+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -411171,6 +411171,21 @@
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/720730/header.jpg"
     },
     {
+        "appid": "720830",
+        "name": "Subtransit Drive",
+        "type": "game",
+        "tags": [
+            "Indie",
+            "Simulation"
+        ],
+        "nsfw": false,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/206aae57a5e11fe2bfc4bfbbc7d8f3d3a74d1b8e/header.jpg?t=1797990942",
+        "added_date": "2026-12-27T06:29:00.702427+00:00",
+        "updated_date": "2026-12-27T06:29:00.702427+00:00"
+    },
+    {
         "appid": "720860",
         "name": "RAID: World War II Soundtrack",
         "added_date": "2025-06-27T02:34:55.243860+00:00",
@@ -442286,7 +442301,7 @@
         "appid": "774461",
         "name": "The Jackbox Party Pack 5",
         "added_date": "2025-06-27T02:33:31.181702+00:00",
-        "updated_date": "2026-11-13T13:18:12.306746+00:00",
+        "updated_date": "2026-12-27T10:20:49.094956+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -562074,7 +562089,7 @@
         "appid": "1005300",
         "name": "The Jackbox Party Pack 6",
         "added_date": "2025-06-27T02:33:25.946692+00:00",
-        "updated_date": "2026-11-13T00:30:51.925960+00:00",
+        "updated_date": "2026-12-27T10:20:49.094956+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -612897,7 +612912,7 @@
         "appid": "1101190",
         "name": "Dungeon Defenders: Awakened",
         "added_date": "2025-06-27T02:31:22.629482+00:00",
-        "updated_date": "2026-10-04T11:31:22.378767+00:00",
+        "updated_date": "2026-12-27T03:27:16.682063+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -681157,7 +681172,7 @@
         "appid": "1211630",
         "name": "The Jackbox Party Pack 7",
         "added_date": "2025-06-27T02:33:58.780753+00:00",
-        "updated_date": "2026-11-12T23:54:36.552647+00:00",
+        "updated_date": "2026-12-27T08:29:18.576928+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -701502,7 +701517,7 @@
         "nsfw": false,
         "drm": false,
         "added_date": "2026-01-24T17:59:24.800370+00:00",
-        "updated_date": "2026-12-20T11:02:10.126305+00:00",
+        "updated_date": "2026-12-27T10:58:34.392703+00:00",
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1253220/header.jpg"
     },
@@ -753042,7 +753057,7 @@
         "appid": "1367080",
         "name": "MOBILE SUIT GUNDAM BATTLE OPERATION 2",
         "added_date": "2025-10-27T14:19:34.924988+00:00",
-        "updated_date": "2026-12-02T11:06:38.555742+00:00",
+        "updated_date": "2026-12-27T12:10:49.860903+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -828995,7 +829010,7 @@
         "appid": "1552350",
         "name": "The Jackbox Party Pack 8",
         "added_date": "2025-06-27T02:34:50.554851+00:00",
-        "updated_date": "2026-11-12T23:55:51.698324+00:00",
+        "updated_date": "2026-12-27T08:29:18.576928+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -864222,7 +864237,7 @@
         "appid": "1641990",
         "name": "Warhammer Combat Cards",
         "added_date": "2025-10-23T11:06:52.822009+00:00",
-        "updated_date": "2026-12-05T20:53:38.435410+00:00",
+        "updated_date": "2026-12-27T09:05:18.735861+00:00",
         "type": "Game",
         "tags": [
             "Free To Play"
@@ -894574,7 +894589,7 @@
         "appid": "1722860",
         "name": "Munchkin Digital",
         "added_date": "2025-10-16T11:51:23.567473+00:00",
-        "updated_date": "2025-11-11T15:00:51.561478+00:00",
+        "updated_date": "2026-12-27T08:29:18.576928+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -921537,7 +921552,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794240/a57c6f8380078b5ad8ef2ee0d7d5c803d4bdc5a4/header.jpg?t=1783907866",
         "added_date": "2026-08-19T14:32:53.116295+00:00",
-        "updated_date": "2026-12-17T15:52:11.304593+00:00"
+        "updated_date": "2026-12-27T05:54:47.557012+00:00"
     },
     {
         "appid": "1794300",
@@ -929347,7 +929362,7 @@
         "appid": "1813430",
         "name": "Beat Banger",
         "added_date": "2025-10-29T06:28:32.733509+00:00",
-        "updated_date": "2026-12-27T00:16:30.955369+00:00",
+        "updated_date": "2026-12-27T07:18:47.994571+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -930697,7 +930712,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817030/1c8c8e96be66109d0b37e9b99c520c8da6b81875/header.jpg?t=1786467438",
         "added_date": "2026-11-15T12:12:37.630780+00:00",
-        "updated_date": "2026-11-15T12:12:37.630780+00:00"
+        "updated_date": "2026-12-27T10:20:49.094956+00:00"
     },
     {
         "appid": "1817050",
@@ -942933,7 +942948,7 @@
         "appid": "1850960",
         "name": "The Jackbox Party Pack 9",
         "added_date": "2025-06-27T02:31:34.625501+00:00",
-        "updated_date": "2026-11-12T23:56:51.703468+00:00",
+        "updated_date": "2026-12-27T08:29:18.576928+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -955957,7 +955972,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1891700/header.jpg?t=1779146431",
         "added_date": "2026-12-21T22:40:39.797502+00:00",
-        "updated_date": "2026-12-22T05:01:02.583365+00:00"
+        "updated_date": "2026-12-27T04:40:31.957572+00:00"
     },
     {
         "appid": "1891780",
@@ -968103,7 +968118,7 @@
         "appid": "1920960",
         "name": "VPet",
         "added_date": "2025-10-03T09:48:40.485842+00:00",
-        "updated_date": "2026-12-26T13:12:58.073374+00:00",
+        "updated_date": "2026-12-27T05:54:47.557012+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -1048298,7 +1048313,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178380/efb81a4d472afc2251121c0d4c940d1dec4d70dc/header.jpg?t=1776551851",
         "added_date": "2026-10-07T14:26:21.600611+00:00",
-        "updated_date": "2026-12-26T01:14:38.223662+00:00"
+        "updated_date": "2026-12-27T09:05:18.735861+00:00"
     },
     {
         "appid": "2178410",
@@ -1060245,7 +1060260,7 @@
         "appid": "2216830",
         "name": "The Jackbox Party Pack 10",
         "added_date": "2025-09-19T05:53:58.229609+00:00",
-        "updated_date": "2026-12-24T13:17:56.510567+00:00",
+        "updated_date": "2026-12-27T10:20:49.094956+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -1076963,7 +1076978,7 @@
         "appid": "2271930",
         "name": "IfSunSets",
         "added_date": "2025-07-18T03:22:55.763769+00:00",
-        "updated_date": "2026-12-23T08:06:14.736518+00:00",
+        "updated_date": "2026-12-27T09:05:18.735861+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1079907,7 +1079922,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281730/da2e159469ce4cfef4c74da3ca9e48a08e27bae5/header.jpg?t=1761428433",
         "added_date": "2026-05-21T04:11:37.224675+00:00",
-        "updated_date": "2026-12-26T15:00:58.461624+00:00"
+        "updated_date": "2026-12-27T09:05:18.735861+00:00"
     },
     {
         "appid": "2281790",
@@ -1082569,7 +1082584,7 @@
         ],
         "nsfw": false,
         "added_date": "2025-10-31T16:24:28.146510+00:00",
-        "updated_date": "2026-12-12T12:21:27.012668+00:00",
+        "updated_date": "2026-12-27T05:54:47.557012+00:00",
         "drm": false,
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2289750/header.jpg"
@@ -1089796,7 +1089811,7 @@
         "appid": "2314160",
         "name": "Tactical Assault VR",
         "added_date": "2025-09-16T07:41:45.203489+00:00",
-        "updated_date": "2026-12-25T12:32:33.005615+00:00",
+        "updated_date": "2026-12-27T09:05:18.735861+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -1155435,7 +1155450,7 @@
         "appid": "2531310",
         "name": "The Last of Us\u2122 Part II Remastered",
         "added_date": "2025-07-22T20:23:13.226230+00:00",
-        "updated_date": "2026-10-27T03:10:14.995733+00:00",
+        "updated_date": "2026-12-27T08:29:18.576928+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -1188339,7 +1188354,7 @@
         "appid": "2652000",
         "name": "The Jackbox Naughty Pack",
         "added_date": "2025-06-27T02:32:59.513645+00:00",
-        "updated_date": "2026-12-24T12:49:24.275405+00:00",
+        "updated_date": "2026-12-27T10:20:49.094956+00:00",
         "type": "Game",
         "tags": [
             "Casual"
@@ -1216434,7 +1216449,7 @@
         "appid": "2753900",
         "name": "The King is Watching",
         "added_date": "2025-09-05T03:42:31.171967+00:00",
-        "updated_date": "2026-12-24T22:57:19.514366+00:00",
+        "updated_date": "2026-12-27T05:54:47.557012+00:00",
         "type": "Game",
         "tags": [
             "Indie",
@@ -1235645,7 +1235660,7 @@
         "appid": "2826180",
         "name": "ChillPulse",
         "added_date": "2025-06-27T02:34:23.303799+00:00",
-        "updated_date": "2026-03-14T09:18:37.755848+00:00",
+        "updated_date": "2026-12-27T03:27:16.682063+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1241366,6 +1241381,21 @@
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849730/header.jpg?t=1715555136",
         "added_date": "2026-09-14T00:09:57.081277+00:00",
         "updated_date": "2026-11-23T01:52:39.167776+00:00"
+    },
+    {
+        "appid": "2849750",
+        "name": "KILLDOZER SIMULATOR",
+        "type": "game",
+        "tags": [
+            "Action",
+            "Simulation"
+        ],
+        "nsfw": false,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/cd418d3586d89e963f103b4cfc20cf0d15c3adca/header_alt_assets_0.jpg?t=1797539494",
+        "added_date": "2026-12-27T12:16:56.592743+00:00",
+        "updated_date": "2026-12-27T12:16:56.592743+00:00"
     },
     {
         "appid": "2849800",
@@ -1266552,7 +1266582,7 @@
         "appid": "2948640",
         "name": "The Jackbox Survey Scramble",
         "added_date": "2025-06-27T02:34:34.268820+00:00",
-        "updated_date": "2026-11-13T15:01:42.974445+00:00",
+        "updated_date": "2026-12-27T10:20:49.094956+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -1303788,7 +1303818,7 @@
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3105440/header.jpg",
         "added_date": "2026-04-30T22:46:25.041607+00:00",
-        "updated_date": "2026-12-19T02:14:13.266201+00:00"
+        "updated_date": "2026-12-27T09:05:18.735861+00:00"
     },
     {
         "appid": "3105570",
@@ -1317301,7 +1317331,7 @@
         "appid": "3164500",
         "name": "Schedule I",
         "added_date": "2025-10-28T22:30:50.613041+00:00",
-        "updated_date": "2026-12-24T12:52:39.926421+00:00",
+        "updated_date": "2026-12-27T06:38:47.832539+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -1330521,7 +1330551,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219010/df063c5a4c757290be45be0690f23954a64d4778/header.jpg?t=1784313817",
         "added_date": "2026-07-20T07:25:50.733652+00:00",
-        "updated_date": "2026-11-30T00:29:47.435300+00:00"
+        "updated_date": "2026-12-27T04:40:31.957572+00:00"
     },
     {
         "appid": "3219020",
@@ -1344549,7 +1344579,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284200/0e6265778c384c35c29de2f4464e4b114e9afc78/header.jpg?t=1796733537",
         "added_date": "2026-12-11T23:08:26.314908+00:00",
-        "updated_date": "2026-12-21T14:19:24.457494+00:00"
+        "updated_date": "2026-12-27T06:38:47.832539+00:00"
     },
     {
         "appid": "3284270",
@@ -1353301,7 +1353331,7 @@
         "appid": "3334660",
         "name": "Winion Virus",
         "added_date": "2025-10-14T05:51:56.828148+00:00",
-        "updated_date": "2026-11-01T17:42:40.539420+00:00",
+        "updated_date": "2026-12-27T07:18:47.994571+00:00",
         "type": "Game",
         "tags": [
             "Indie",
@@ -1359239,7 +1359269,7 @@
         "appid": "3364070",
         "name": "The Jackbox Party Pack 11",
         "added_date": "2025-10-24T23:54:31.442543+00:00",
-        "updated_date": "2026-11-13T00:04:06.808302+00:00",
+        "updated_date": "2026-12-27T09:05:33.735665+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1369659,7 +1369689,7 @@
         ],
         "nsfw": false,
         "added_date": "2025-12-12T22:12:24.217577+00:00",
-        "updated_date": "2026-12-26T01:16:10.211737+00:00",
+        "updated_date": "2026-12-27T05:54:47.557012+00:00",
         "drm": false,
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3419910/header.jpg"
@@ -1395552,7 +1395582,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
         "added_date": "2026-12-18T12:01:47.660357+00:00",
-        "updated_date": "2026-12-26T05:58:56.520976+00:00"
+        "updated_date": "2026-12-27T07:18:47.994571+00:00"
     },
     {
         "appid": "3585520",
@@ -1405503,7 +1405533,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3659280/e2a592f120870e43acf513957dce578e016adb01/header.jpg?t=1783523738",
         "added_date": "2026-10-07T23:54:17.908092+00:00",
-        "updated_date": "2026-12-20T14:03:11.551287+00:00"
+        "updated_date": "2026-12-27T04:40:31.957572+00:00"
     },
     {
         "appid": "3659410",
@@ -1442928,7 +1442958,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4009490/aed480407ed537b798a2dfa23ec840b4507a2b64/header.jpg?t=1795610102",
         "added_date": "2026-11-30T17:24:22.194702+00:00",
-        "updated_date": "2026-12-15T19:12:08.064948+00:00"
+        "updated_date": "2026-12-27T06:38:47.832539+00:00"
     },
     {
         "appid": "4009730",
@@ -1451678,7 +1451708,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4132330/f7e10419b196f7a814eb941ee88f8a648ae7d459/header.jpg?t=1787256029",
         "added_date": "2026-08-23T20:33:35.509405+00:00",
-        "updated_date": "2026-12-03T02:21:14.443225+00:00"
+        "updated_date": "2026-12-27T09:44:03.927353+00:00"
     },
     {
         "appid": "4132890",
@@ -1464451,7 +1464481,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4282500/21d618af6bdb3be75a8b923bf8d38328aaba1820/header.jpg?t=1785720042",
         "added_date": "2026-11-28T16:09:13.233716+00:00",
-        "updated_date": "2026-12-04T23:20:45.104575+00:00"
+        "updated_date": "2026-12-27T04:40:31.957572+00:00"
     },
     {
         "appid": "4282510",
@@ -1483283,7 +1483313,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4689630/e678ce4c089f844e9e0eb116e82ce336d1a6aa39/header.jpg?t=1793195097",
         "added_date": "2026-10-30T14:47:21.679532+00:00",
-        "updated_date": "2026-10-30T14:47:21.679532+00:00"
+        "updated_date": "2026-12-27T07:18:47.994571+00:00"
     },
     {
         "appid": "4689770",
@@ -1485446,6 +1485476,28 @@
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4765740/cb15231dd9e666bb54663f21a1860663039710d2/header.jpg?t=1793292792",
         "added_date": "2026-10-30T14:47:37.796804+00:00",
         "updated_date": "2026-10-30T14:47:37.796804+00:00"
+    },
+    {
+        "appid": "4766300",
+        "name": "Neverwood",
+        "type": "game",
+        "tags": [
+            "Indie",
+            "RPG",
+            "Strategy",
+            "Early Access"
+        ],
+        "nsfw": true,
+        "drm": false,
+        "dlc": {
+            "4810860": {
+                "name": "App 4810860",
+                "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/4810860/header.jpg"
+            }
+        },
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4766300/9230890e3774c3252594acae185d2d84a9a8ee87/header.jpg?t=1796141033",
+        "added_date": "2026-12-27T05:05:12.626932+00:00",
+        "updated_date": "2026-12-27T05:05:12.626932+00:00"
     },
     {
         "appid": "4767430",
@@ -1488339,7 +1488391,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893850/786c3f442974f0a0b1cfd33bbc651f4f2c6128ee/header_alt_assets_0.jpg?t=1797293275",
         "added_date": "2026-12-15T22:17:35.439408+00:00",
-        "updated_date": "2026-12-17T21:29:44.142648+00:00"
+        "updated_date": "2026-12-27T06:38:47.832539+00:00"
     },
     {
         "appid": "4895530",
@@ -1491601,7 +1491653,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e685d2a2a8486df03dd001edf581a792597ff5a/header.jpg?t=1791896615",
         "added_date": "2026-12-13T15:53:23.325723+00:00",
-        "updated_date": "2026-12-23T18:13:30.593561+00:00"
+        "updated_date": "2026-12-27T05:54:47.557012+00:00"
     },
     {
         "appid": "5099380",
@@ -1493119,7 +1493171,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211690/66fafe67b8afae3c58f9e1aab17c7f2e0fed67e9/header.jpg?t=1797259983",
         "added_date": "2026-12-15T15:49:43.935975+00:00",
-        "updated_date": "2026-12-15T15:49:43.935975+00:00"
+        "updated_date": "2026-12-27T05:55:02.558572+00:00"
     },
     {
         "appid": "5212940",
@@ -1494122,7 +1494174,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343650/7712d501d44766d720b92d47781bd3dab1786c18/header.jpg?t=1796130460",
         "added_date": "2026-12-03T09:42:45.903346+00:00",
-        "updated_date": "2026-12-23T01:42:11.751607+00:00"
+        "updated_date": "2026-12-27T10:58:34.392703+00:00"
     },
     {
         "appid": "5344340",
@@ -1494551,6 +1494603,27 @@
         "updated_date": "2026-12-03T01:14:49.927183+00:00"
     },
     {
+        "appid": "5458210",
+        "name": "How They Built the Pyramids",
+        "type": "game",
+        "tags": [
+            "Casual",
+            "Indie",
+            "Simulation"
+        ],
+        "nsfw": false,
+        "drm": false,
+        "dlc": {
+            "5666470": {
+                "name": "App 5666470",
+                "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/5666470/header.jpg"
+            }
+        },
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/599d916ffb86b5b08f77205dff6b762d4a9ed836/header.jpg?t=1796980171",
+        "added_date": "2026-12-27T12:13:29.070624+00:00",
+        "updated_date": "2026-12-27T12:13:29.070624+00:00"
+    },
+    {
         "appid": "5458740",
         "name": "Data Center Tycoon",
         "type": "game",
@@ -1494614,7 +1494687,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475960/dc29630dc6764bee4bfc041b42ebbbcfd1cb706a/header.jpg?t=1793602316",
         "added_date": "2026-11-03T16:30:52.636947+00:00",
-        "updated_date": "2026-12-24T18:44:01.523569+00:00"
+        "updated_date": "2026-12-27T07:19:02.995931+00:00"
     },
     {
         "appid": "5482350",
@@ -1494785,7 +1494858,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1795542925",
         "added_date": "2026-11-27T04:39:48.534007+00:00",
-        "updated_date": "2026-12-26T22:56:30.520587+00:00"
+        "updated_date": "2026-12-27T07:19:02.995931+00:00"
     },
     {
         "appid": "5533400",
@@ -1494847,7 +1494920,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562170/7943b48699be6dd05607d59e001edc3941de75dd/header.jpg?t=1796118296",
         "added_date": "2026-12-22T01:02:52.964036+00:00",
-        "updated_date": "2026-12-22T01:02:52.964036+00:00"
+        "updated_date": "2026-12-27T09:05:33.735665+00:00"
     },
     {
         "appid": "5563270",
@@ -1494963,7 +1495036,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5598620/c2829e77565bc5affa7cbe943ad91d9a779b7307/header.jpg?t=1797027265",
         "added_date": "2026-12-20T06:59:58.405193+00:00",
-        "updated_date": "2026-12-25T05:06:29.523382+00:00"
+        "updated_date": "2026-12-27T07:54:03.345937+00:00"
     },
     {
         "appid": "5611850",
@@ -1494993,7 +1495066,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/b7ee1fba1417698f3361ab6de92b1e2448ba5dfc/header.jpg?t=1796998492",
         "added_date": "2026-12-13T19:38:07.511073+00:00",
-        "updated_date": "2026-12-25T00:17:36.058925+00:00"
+        "updated_date": "2026-12-27T08:29:18.576928+00:00"
     },
     {
         "appid": "5644030",
