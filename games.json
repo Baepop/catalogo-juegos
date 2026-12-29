@@ -62861,7 +62861,7 @@
         "appid": "223070",
         "name": "Torchlight II GUTS",
         "added_date": "2025-06-27T02:34:02.240759+00:00",
-        "updated_date": "2025-06-27T02:34:02.240759+00:00",
+        "updated_date": "2026-12-29T08:18:43.046188+00:00",
         "type": "Tool",
         "tags": [],
         "nsfw": false,
@@ -72202,7 +72202,7 @@
         "appid": "236390",
         "name": "War Thunder",
         "added_date": "2025-10-26T08:10:40.570325+00:00",
-        "updated_date": "2026-12-27T12:41:35.002129+00:00",
+        "updated_date": "2026-12-29T13:41:44.268153+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -81486,7 +81486,7 @@
         "appid": "251230",
         "name": "Livelock",
         "added_date": "2025-06-27T02:31:41.438512+00:00",
-        "updated_date": "2026-11-01T21:30:45.488796+00:00",
+        "updated_date": "2026-12-29T09:29:28.388590+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -82646,7 +82646,7 @@
         "appid": "252490",
         "name": "Rust",
         "added_date": "2025-10-27T05:36:47.826436+00:00",
-        "updated_date": "2026-12-28T18:18:42.235862+00:00",
+        "updated_date": "2026-12-29T06:47:12.356636+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -150691,7 +150691,7 @@
         "appid": "337410",
         "name": "Karos",
         "added_date": "2025-10-12T07:38:23.680430+00:00",
-        "updated_date": "2026-12-25T17:16:49.449359+00:00",
+        "updated_date": "2026-12-29T11:14:58.749439+00:00",
         "type": "Game",
         "tags": [
             "Massively Multiplayer",
@@ -216176,7 +216176,7 @@
         "appid": "410340",
         "name": "Liftoff",
         "added_date": "2025-09-12T06:35:45.293272+00:00",
-        "updated_date": "2026-12-22T23:56:40.740625+00:00",
+        "updated_date": "2026-12-29T06:47:12.356636+00:00",
         "type": "Game",
         "tags": [
             "Indie",
@@ -257258,7 +257258,7 @@
             "Simulation",
             "Strategy"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "596120": {
@@ -399618,7 +399618,7 @@
             "RPG",
             "Strategy"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "996330": {
@@ -443751,7 +443751,7 @@
             "Simulation",
             "Free To Play"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "1223580": {
@@ -445252,7 +445252,7 @@
         "appid": "779430",
         "name": "Full Ace Tennis Simulator",
         "added_date": "2025-06-27T02:31:58.547540+00:00",
-        "updated_date": "2026-12-04T13:26:23.879996+00:00",
+        "updated_date": "2026-12-29T13:02:14.128654+00:00",
         "type": "Game",
         "tags": [
             "Simulation",
@@ -445420,7 +445420,7 @@
             "Casual",
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "added_date": "2025-11-06T01:58:47.196555+00:00",
         "updated_date": "2025-11-06T01:58:47.196555+00:00",
         "drm": false,
@@ -458821,7 +458821,7 @@
             "Casual",
             "RPG"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "958820": {
@@ -473877,7 +473877,7 @@
             "Casual",
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": [],
         "header_image": "",
@@ -482097,7 +482097,7 @@
         "appid": "841600",
         "name": "Aura of Worlds",
         "added_date": "2025-07-21T08:42:06.875820+00:00",
-        "updated_date": "2026-11-19T16:51:14.288541+00:00",
+        "updated_date": "2026-12-29T13:02:14.128654+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -485158,7 +485158,7 @@
             "Adventure",
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "940670": {
@@ -490158,7 +490158,7 @@
             "Adventure",
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "1010940": {
@@ -490292,7 +490292,7 @@
         "name": "Magical Fable: The Princess of Light",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/855940/header.jpg?t=1525395473",
@@ -517464,7 +517464,7 @@
             "Sports",
             "Strategy"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/907460/header.jpg"
@@ -526035,7 +526035,7 @@
             "Sports",
             "Strategy"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/925040/header.jpg?t=1619038978",
@@ -530685,7 +530685,7 @@
         "name": "Hentai Strip Shot",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/935560/header.jpg?t=1546767722",
@@ -548163,7 +548163,7 @@
         "name": "A night with Natalie",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974680/header.jpg?t=1541510732",
@@ -589612,7 +589612,7 @@
         "name": "Cyber City",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1061930/header.jpg?t=1576598325",
@@ -594462,7 +594462,7 @@
         "name": "Hentai energy",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071680/header.jpg?t=1568732356",
@@ -602725,7 +602725,7 @@
             "Indie",
             "Simulation"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "1099380": {
@@ -618887,7 +618887,7 @@
         "appid": "1114150",
         "name": "CarX Street",
         "added_date": "2025-10-05T19:46:20.713835+00:00",
-        "updated_date": "2026-12-28T20:16:12.779724+00:00",
+        "updated_date": "2026-12-29T13:45:59.283517+00:00",
         "type": "Game",
         "tags": [
             "Massively Multiplayer",
@@ -622421,7 +622421,7 @@
             "Indie",
             "RPG"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1122090/header.jpg"
@@ -626071,7 +626071,7 @@
         "appid": "1129540",
         "name": "Orc Massage",
         "added_date": "2025-06-27T02:32:23.598583+00:00",
-        "updated_date": "2026-12-25T14:19:33.447626+00:00",
+        "updated_date": "2026-12-29T01:43:43.939522+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -679380,7 +679380,7 @@
         "appid": "1207650",
         "name": "Suzerain",
         "added_date": "2025-07-31T06:01:33.613640+00:00",
-        "updated_date": "2026-12-24T11:01:03.450580+00:00",
+        "updated_date": "2026-12-29T13:02:14.128654+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -730131,7 +730131,7 @@
         "name": "Escape from the hospital",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311310/header.jpg?t=1666986849",
@@ -741109,7 +741109,7 @@
             "Indie",
             "Simulation"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "1672290": {
@@ -798211,7 +798211,7 @@
         "appid": "1471180",
         "name": "\u68a6\u6c5f\u6e56",
         "added_date": "2025-06-27T02:32:30.317594+00:00",
-        "updated_date": "2026-10-12T07:02:43.859056+00:00",
+        "updated_date": "2026-12-29T10:39:28.628499+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -805367,7 +805367,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490570/88fe8479154764080427ee0b703b2b72447740a4/header.jpg?t=1789415276",
         "added_date": "2026-09-14T23:58:28.558531+00:00",
-        "updated_date": "2026-10-13T13:24:57.501390+00:00"
+        "updated_date": "2026-12-29T06:47:12.356636+00:00"
     },
     {
         "appid": "1490580",
@@ -813121,7 +813121,7 @@
         "name": "Megacraft Hentai Survival",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1508950/header.jpg?t=1628164968",
@@ -824588,7 +824588,7 @@
         ],
         "nsfw": false,
         "added_date": "2025-11-01T08:43:01.607958+00:00",
-        "updated_date": "2026-10-12T06:29:35.736788+00:00",
+        "updated_date": "2026-12-29T01:43:43.939522+00:00",
         "drm": false,
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1541370/header.jpg"
@@ -827656,7 +827656,7 @@
         "appid": "1549620",
         "name": "Push The Box 3D",
         "added_date": "2025-07-18T11:22:47.743197+00:00",
-        "updated_date": "2026-11-29T00:08:23.891187+00:00",
+        "updated_date": "2026-12-29T13:02:14.128654+00:00",
         "type": "Game",
         "tags": [
             "Casual"
@@ -828328,7 +828328,7 @@
         "appid": "1551360",
         "name": "Forza Horizon 5",
         "added_date": "2025-10-02T10:52:05.608549+00:00",
-        "updated_date": "2026-12-02T20:32:42.742535+00:00",
+        "updated_date": "2026-12-29T06:47:12.356636+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -847793,7 +847793,7 @@
         "name": "Elewder",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1597710/header.jpg?t=1666278236",
@@ -849243,7 +849243,7 @@
             "Indie",
             "RPG"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "1774670": {
@@ -875926,7 +875926,7 @@
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1674200/header.jpg",
         "added_date": "2026-04-19T14:31:56.406958+00:00",
-        "updated_date": "2026-12-28T20:16:12.779724+00:00"
+        "updated_date": "2026-12-29T02:54:59.191845+00:00"
     },
     {
         "appid": "1674440",
@@ -974521,7 +974521,7 @@
         "appid": "1938090",
         "name": "Call of Duty\u00ae",
         "added_date": "2025-10-11T11:58:31.885047+00:00",
-        "updated_date": "2026-12-22T02:29:45.540424+00:00",
+        "updated_date": "2026-12-29T01:27:13.882577+00:00",
         "type": "Game",
         "tags": [
             "Action"
@@ -981517,7 +981517,7 @@
             "RPG",
             "Simulation"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "1962480": {
@@ -983926,7 +983926,7 @@
         "name": "My Stepmom is a Futanari Chemist",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964470/header.jpg?t=1661056197",
@@ -987451,7 +987451,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973710/b5b46ac662628b5e2836a830ad17686eb60df5cb/header.jpg?t=1788488228",
         "added_date": "2026-11-15T12:12:49.707968+00:00",
-        "updated_date": "2026-12-17T15:52:11.304593+00:00"
+        "updated_date": "2026-12-29T11:14:58.749439+00:00"
     },
     {
         "appid": "1973730",
@@ -994747,7 +994747,7 @@
         "name": "Anime Armpits",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1995600/header.jpg?t=1652239059",
@@ -1003175,7 +1003175,7 @@
         "appid": "2019790",
         "name": "Liftoff - Slipstream",
         "added_date": "2025-06-27T02:33:23.256292+00:00",
-        "updated_date": "2026-12-02T19:13:42.085650+00:00",
+        "updated_date": "2026-12-29T06:47:12.356636+00:00",
         "type": "DLC",
         "tags": [
             "Indie",
@@ -1011778,7 +1011778,7 @@
             "Indie",
             "Simulation"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "2230570": {
@@ -1012495,7 +1012495,7 @@
         "name": "The Futanati",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068360/header.jpg?t=1660071104",
@@ -1027588,7 +1027588,7 @@
         "name": "Among Ass: Trilogy",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2112160/header.jpg?t=1660827149",
@@ -1031045,7 +1031045,7 @@
         "name": "Venus in Furs: Sensual Pleasure",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2122830/header.jpg?t=1737491412",
@@ -1041163,7 +1041163,7 @@
             "Action",
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "2211740": {
@@ -1049088,7 +1049088,7 @@
         "name": "Sex Toys",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180740/header.jpg?t=1670008700",
@@ -1053380,7 +1053380,7 @@
         "name": "Fates: Determination",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194000/header.jpg?t=1752391948",
@@ -1056365,7 +1056365,7 @@
         "name": "Sex Teacher",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2203770/header.jpg?t=1667306846",
@@ -1056924,7 +1056924,7 @@
         "name": "Sexy Elf",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205740/353df5e9f575650d075c3d0ba901e64ff56dd0b1/header.jpg?t=1782704963",
@@ -1067244,7 +1067244,7 @@
         "nsfw": true,
         "drm": false,
         "added_date": "2026-02-24T15:32:30.139229+00:00",
-        "updated_date": "2026-12-26T10:08:42.426400+00:00",
+        "updated_date": "2026-12-29T08:55:58.268080+00:00",
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2241000/header.jpg"
     },
@@ -1079563,7 +1079563,7 @@
             "Adventure",
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "2303240": {
@@ -1105768,7 +1105768,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364580/efee60b64009678a60174f470b33f9e741d2eff9/header.jpg?t=1780326454",
         "added_date": "2026-06-24T07:05:20.089475+00:00",
-        "updated_date": "2026-12-26T01:14:53.224622+00:00"
+        "updated_date": "2026-12-29T13:45:59.283517+00:00"
     },
     {
         "appid": "2364610",
@@ -1108663,7 +1108663,7 @@
         "name": "Fantasy Love",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2374360/header.jpg?t=1684694371",
@@ -1110139,7 +1110139,7 @@
         "tags": [
             "Sports"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "2394480": {
@@ -1119242,7 +1119242,7 @@
             "Adventure",
             "RPG"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2409130/header.jpg"
@@ -1123829,7 +1123829,7 @@
         "appid": "2424480",
         "name": "No Heroes Here 2",
         "added_date": "2025-10-19T03:24:33.788421+00:00",
-        "updated_date": "2025-10-19T03:24:33.788421+00:00",
+        "updated_date": "2026-12-29T08:18:43.046188+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -1131766,7 +1131766,7 @@
         "name": "Sex Simulator - BDSM 2",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2450530/header.jpg?t=1685048666",
@@ -1147997,7 +1147997,7 @@
         "name": "Sweety Sweets",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506400/header.jpg?t=1692553266",
@@ -1148093,7 +1148093,7 @@
         "name": "Hunter Girls",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506470/header.jpg?t=1692447430",
@@ -1152510,7 +1152510,7 @@
         "name": "Only Cum!",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2521110/header.jpg?t=1692569052",
@@ -1171500,7 +1171500,7 @@
             "Casual",
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "2613470": {
@@ -1199103,7 +1199103,7 @@
         "name": "28 Babes Later",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2691700/header.jpg?t=1717117549",
@@ -1206066,7 +1206066,7 @@
         "name": "College Sex - Episode 5",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716530/header.jpg?t=1701257701",
@@ -1208305,7 +1208305,7 @@
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2723430/header.jpg",
         "added_date": "2026-04-30T21:58:52.108822+00:00",
-        "updated_date": "2026-12-24T07:30:51.589394+00:00"
+        "updated_date": "2026-12-29T06:47:12.356636+00:00"
     },
     {
         "appid": "2723440",
@@ -1228408,7 +1228408,7 @@
         ],
         "nsfw": false,
         "added_date": "2025-11-13T16:31:11.797435+00:00",
-        "updated_date": "2026-12-18T23:56:26.227764+00:00",
+        "updated_date": "2026-12-29T07:01:57.782171+00:00",
         "drm": false,
         "dlc": {
             "3550790": {
@@ -1239097,7 +1239097,7 @@
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2840470/header.jpg",
         "added_date": "2026-04-24T18:50:19.224923+00:00",
-        "updated_date": "2026-12-25T05:25:45.119271+00:00"
+        "updated_date": "2026-12-29T13:45:59.283517+00:00"
     },
     {
         "appid": "2840480",
@@ -1241253,7 +1241253,7 @@
         "name": "The Book of Outcasts",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849180/header.jpg?t=1762861680",
@@ -1243981,7 +1243981,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2860410/header.jpg?t=1785837881",
         "added_date": "2026-08-19T14:17:46.913388+00:00",
-        "updated_date": "2026-10-12T01:10:19.326703+00:00"
+        "updated_date": "2026-12-29T11:14:58.749439+00:00"
     },
     {
         "appid": "2860450",
@@ -1247703,7 +1247703,7 @@
         "name": "Doll Defenders",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874780/header.jpg?t=1715616044",
@@ -1249501,7 +1249501,7 @@
         "appid": "2880730",
         "name": "AI2U: With You 'Til The End",
         "added_date": "2025-09-26T15:04:38.182534+00:00",
-        "updated_date": "2026-12-27T20:42:52.039623+00:00",
+        "updated_date": "2026-12-29T06:47:12.356636+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1253809,7 +1253809,7 @@
             "Casual",
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "4298120": {
@@ -1265220,7 +1265220,7 @@
         "name": "Dr. Murph",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943200/header.jpg?t=1746518435",
@@ -1268859,7 +1268859,7 @@
         "name": "Witch Potions - Craft of Lust",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2957880/2e45bfa5518600483d77ff555dadd3c184e79a91/header.jpg?t=1795011455",
@@ -1291255,7 +1291255,7 @@
         "appid": "3048280",
         "name": "Realistic Ragdoll Sandbox",
         "added_date": "2025-06-27T02:32:30.107594+00:00",
-        "updated_date": "2026-08-11T22:09:59.093124+00:00",
+        "updated_date": "2026-12-29T11:14:58.749439+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -1291445,7 +1291445,7 @@
         "name": "BDSM Sex - Episode 7",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3049000/header.jpg?t=1718832878",
@@ -1292746,7 +1292746,7 @@
         "appid": "3054950",
         "name": "Frost Survival VR",
         "added_date": "2025-10-27T02:58:05.574973+00:00",
-        "updated_date": "2026-12-16T08:35:49.343981+00:00",
+        "updated_date": "2026-12-29T07:01:57.782171+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1317839,7 +1317839,7 @@
         "appid": "3165830",
         "name": "JASON, Coming of Age",
         "added_date": "2025-10-28T23:48:22.516477+00:00",
-        "updated_date": "2026-12-23T22:07:32.722680+00:00",
+        "updated_date": "2026-12-29T08:18:43.046188+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1318192,7 +1318192,7 @@
         "name": "BDSM Sex - Episode 8",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167450/header.jpg?t=1724168660",
@@ -1319848,7 +1319848,7 @@
         "name": "BDSM Sex - Episode 9",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3173070/header.jpg?t=1725917259",
@@ -1321840,7 +1321840,7 @@
             "Casual",
             "RPG"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "4334940": {
@@ -1334214,7 +1334214,7 @@
             "Indie",
             "Simulation"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3236100/header.jpg"
@@ -1348098,7 +1348098,7 @@
         "appid": "3304570",
         "name": "Schoolteacher Simulator",
         "added_date": "2025-07-21T08:38:14.906286+00:00",
-        "updated_date": "2025-07-21T08:38:14.906286+00:00",
+        "updated_date": "2026-12-29T01:43:43.939522+00:00",
         "type": "Game",
         "tags": [
             "Simulation"
@@ -1353652,7 +1353652,7 @@
         "appid": "3337140",
         "name": "After Inc: Revival",
         "added_date": "2025-10-17T03:00:39.941084+00:00",
-        "updated_date": "2026-11-25T23:46:47.170905+00:00",
+        "updated_date": "2026-12-29T13:45:59.283517+00:00",
         "type": "Game",
         "tags": [
             "Simulation",
@@ -1355730,7 +1355730,7 @@
             "Indie",
             "RPG"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "3899260": {
@@ -1358303,7 +1358303,7 @@
         "name": "Model Casting",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "3417710": {
@@ -1361947,7 +1361947,7 @@
         "name": "Baskin All-In: The Family",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3377550/952ec700ccf6c59ff31645e18bd8fa9764c951d9/header.jpg?t=1773552010",
@@ -1362531,7 +1362531,7 @@
         "appid": "3381120",
         "name": "ZDSimulator",
         "added_date": "2025-10-15T06:39:48.781098+00:00",
-        "updated_date": "2026-12-25T03:04:06.623636+00:00",
+        "updated_date": "2026-12-29T11:14:58.749439+00:00",
         "type": "Game",
         "tags": [
             "Simulation"
@@ -1366773,7 +1366773,7 @@
             "Indie",
             "Strategy"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "3813400": {
@@ -1366832,7 +1366832,7 @@
         "appid": "3405460",
         "name": "Melon Clicker",
         "added_date": "2025-10-22T18:22:01.322309+00:00",
-        "updated_date": "2026-08-09T00:21:02.804671+00:00",
+        "updated_date": "2026-12-29T06:47:12.356636+00:00",
         "type": "Game",
         "tags": [
             "Casual",
@@ -1370262,7 +1370262,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3423990/9def76ecd226046502b6bc293740623de4493214/header.jpg?t=1787003187",
         "added_date": "2026-09-25T09:48:55.741121+00:00",
-        "updated_date": "2026-10-04T22:16:51.971461+00:00"
+        "updated_date": "2026-12-29T13:45:59.283517+00:00"
     },
     {
         "appid": "3424040",
@@ -1391621,7 +1391621,7 @@
         "name": "JNZ: Anchor Archetype",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558200/6371c2b365009785dc57bcf5aa317f5e4f6bfeef/header.jpg?t=1775393103",
@@ -1401685,7 +1401685,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3633750/e29570cf235d61828953fcd3369105a20977f15e/header.jpg?t=1782370835",
         "added_date": "2026-06-28T05:58:13.858962+00:00",
-        "updated_date": "2026-12-25T05:28:00.926799+00:00"
+        "updated_date": "2026-12-29T12:26:29.001379+00:00"
     },
     {
         "appid": "3633760",
@@ -1410527,7 +1410527,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3699850/cb83990ef1a4ffd7e360d2b00a3d5fe7b39f0227/header.jpg?t=1794686807",
         "added_date": "2026-12-13T12:02:00.635304+00:00",
-        "updated_date": "2026-12-13T12:02:00.635304+00:00"
+        "updated_date": "2026-12-29T13:02:14.128654+00:00"
     },
     {
         "appid": "3699940",
@@ -1415429,7 +1415429,7 @@
         "name": "My Secretary Bird",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3742910/16b0da7611b63b46068a3ebca42d621a046066c6/header.jpg?t=1774434769",
@@ -1417363,7 +1417363,7 @@
         "name": "\u7149\u91d1\u8853\u58eb\u7684\u79d8\u85e5",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3759330/de771403c12efe503192a1c9a0c6e6a8bbedb7d1/header.jpg?t=1761205291",
@@ -1418230,7 +1418230,7 @@
             "Casual",
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "3836310": {
@@ -1428673,7 +1428673,7 @@
         "name": "Queen of the fallen land",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3862660/90ea4e73c6ce7441f825e443675ee8499f970cda/header.jpg?t=1755584723",
@@ -1429098,7 +1429098,7 @@
         "name": "BNWO",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3867300/65b6f418c2d809d7bb8a020daac5441456b56519/header.jpg?t=1778589902",
@@ -1429291,7 +1429291,7 @@
         "name": "\u30ab\u30a8\u30ebvs\u58c1\u753b\u5a182\u3000\u88cf\u968e\u5c64",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3869210/0dfaa5fdcae01acc203440e97b06193a30e25a1b/header.jpg?t=1755446815",
@@ -1431548,7 +1431548,7 @@
         "tags": [
             "Casual"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3891360/header.jpg"
@@ -1432990,7 +1432990,7 @@
         "tags": [
             "Casual"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "3943510": {
@@ -1434442,7 +1434442,7 @@
         "name": "Lust Arena",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3919350/6b3b221fdace1ed1cf277dfbc5bb0924535dc2b8/header.jpg?t=1755111908",
@@ -1438567,7 +1438567,7 @@
             "RPG",
             "Free To Play"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "4074540": {
@@ -1440692,7 +1440692,7 @@
         "name": "Yandere Goth BDSM 10",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": [],
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3982390/header.jpg",
@@ -1440724,7 +1440724,7 @@
             "Indie",
             "Early Access"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3982450/d38cd4b83187f8bbb30134bda1fcc3885bd45cad/header.jpg?t=1788293261",
@@ -1441195,7 +1441195,7 @@
             "RPG",
             "Free To Play"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "4155780": {
@@ -1442212,7 +1442212,7 @@
         "name": "\u9ed1\u5c71\u6e38\u620f\u516c\u53f8",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3997900/05841db7fc4b7a01ab91d4963198e3368d82b6e2/header.jpg?t=1758565941",
@@ -1442241,7 +1442241,7 @@
         "name": "Japanese Dominatrixes Are the Best",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": [],
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3998450/header.jpg",
@@ -1442496,7 +1442496,7 @@
         "name": "WHISPERS OF GODDESS",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001730/4a0d7514819c4ec14e6c45fcee986c5dcf3a0f81/header.jpg?t=1757673696",
@@ -1445753,6 +1445753,24 @@
         "updated_date": "2026-12-17T11:47:38.883576+00:00"
     },
     {
+        "appid": "4045760",
+        "name": "Project: Home!",
+        "type": "game",
+        "tags": [
+            "Adventure",
+            "Casual",
+            "Indie",
+            "RPG",
+            "Simulation"
+        ],
+        "nsfw": true,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045760/8041b792dbfb8ad4f4f869feb9da025eef5973c2/header.jpg?t=1794583064",
+        "added_date": "2026-12-29T07:06:14.936728+00:00",
+        "updated_date": "2026-12-29T07:06:14.936728+00:00"
+    },
+    {
         "appid": "4045860",
         "name": "\u50f5\u5c38\u730e\u4eba Zombie Hunter",
         "added_date": "2025-10-15T12:03:13.731059+00:00",
@@ -1447198,7 +1447216,7 @@
         "name": "Sex Game - Naughty Couple - Episode 8",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4073210/56257f9135cb3c1cd04a2fc49eafa2f2eee0751a/header.jpg?t=1759782954",
@@ -1448051,7 +1448069,7 @@
         "name": "Vape Simulator",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4086320/95a6f0ecc1efd531f964957fc0f439121965c9e7/header.jpg?t=1759677152",
@@ -1448936,7 +1448954,7 @@
         "name": "Intimate Massage with a Snow Leopard Lady",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098760/092578dac42b0b11faf94b748e08ffd8daf6e5a5/header.jpg?t=1763149227",
@@ -1450733,7 +1450751,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4126040/bf9b76d25ac135baf8f313d9a095e754fd2e950b/header.jpg?t=1789523496",
         "added_date": "2026-09-16T04:06:38.484778+00:00",
-        "updated_date": "2026-12-24T08:23:59.163118+00:00"
+        "updated_date": "2026-12-29T12:26:29.001379+00:00"
     },
     {
         "appid": "4126220",
@@ -1451965,7 +1451983,7 @@
         "name": "Kameko: Cosplay Love Story",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4135050/c630bc2da6e40fc5d1d40c2e575b5fa124efeb3a/header.jpg?t=1795411313",
@@ -1456015,6 +1456033,42 @@
         "updated_date": "2026-12-01T15:07:39.627491+00:00"
     },
     {
+        "appid": "4162770",
+        "name": "TurboJoy",
+        "type": "game",
+        "tags": [
+            "Action",
+            "Adventure",
+            "Casual",
+            "Simulation",
+            "Sports"
+        ],
+        "nsfw": false,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162770/149a5dbaceaed33da47a64a92075eb8f886f73e4/header.jpg?t=1764577324",
+        "added_date": "2026-12-29T08:12:51.723125+00:00",
+        "updated_date": "2026-12-29T08:12:51.723125+00:00"
+    },
+    {
+        "appid": "4162960",
+        "name": "Run from the Cops!",
+        "type": "game",
+        "tags": [
+            "Adventure",
+            "Casual",
+            "Indie",
+            "Simulation",
+            "Sports"
+        ],
+        "nsfw": false,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162960/297ea0b793961bbd75dc18fc3cf84a2cab05b539/header.jpg?t=1764577463",
+        "added_date": "2026-12-29T08:12:49.633371+00:00",
+        "updated_date": "2026-12-29T08:12:49.633371+00:00"
+    },
+    {
         "appid": "4163000",
         "name": "Crypto Trading Simulator",
         "type": "game",
@@ -1456073,6 +1456127,24 @@
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4163150/4aa1689d079d9b4473494eb01609a60152e1fbbf/header.jpg?t=1793136693",
         "added_date": "2026-11-01T21:11:22.517448+00:00",
         "updated_date": "2026-11-01T21:11:22.517448+00:00"
+    },
+    {
+        "appid": "4163340",
+        "name": "Aquabike Rush",
+        "type": "game",
+        "tags": [
+            "Action",
+            "Adventure",
+            "Casual",
+            "Indie",
+            "Simulation"
+        ],
+        "nsfw": false,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4163340/fe60de1669fe87d3ce0d93ba84edd8f8b6f371d8/header.jpg?t=1763977734",
+        "added_date": "2026-12-29T08:12:47.552015+00:00",
+        "updated_date": "2026-12-29T08:12:47.552015+00:00"
     },
     {
         "appid": "4163960",
@@ -1456530,7 +1456602,7 @@
         "name": "Hentai Secretary (Desktop Mascot)",
         "type": "application",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4170950/9c6826823227f5eab10e0dc885d181a0852bb2ed/header.jpg?t=1765773031",
@@ -1456964,7 +1457036,7 @@
         "tags": [
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "4924740": {
@@ -1457367,7 +1457439,7 @@
         "name": "Everyday I Play Board Games with a Summoned Eldritch Girl",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "4184520": {
@@ -1459643,7 +1459715,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4216930/c81ca6042ec91ecbd2f3b7649627c4d04022b391/header.jpg?t=1781538554",
         "added_date": "2026-06-18T06:19:53.504754+00:00",
-        "updated_date": "2026-12-04T13:30:54.045341+00:00"
+        "updated_date": "2026-12-29T13:02:14.128654+00:00"
     },
     {
         "appid": "4216960",
@@ -1460003,7 +1460075,7 @@
         "name": "Easy Money",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4221530/4421dbe53508d21d98a86897abe2de59418bca56/header.jpg?t=1764910264",
@@ -1467065,7 +1467137,7 @@
         "name": "Hentai Fluffy Wolf Camp!!",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4327100/6b5713ee3a90db7881a7e3100405b0ccc02f74c8/header.jpg?t=1768200253",
@@ -1467839,7 +1467911,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342570/d0bf01d3fd356c81350849dd065e9e5a676deded/header.jpg?t=1785517262",
         "added_date": "2026-08-02T14:06:37.837828+00:00",
-        "updated_date": "2026-12-28T21:26:43.037606+00:00"
+        "updated_date": "2026-12-29T11:14:58.749439+00:00"
     },
     {
         "appid": "4342760",
@@ -1469097,7 +1469169,7 @@
         "name": "I Opened an Idle Bar So I Can GOON to HOT GIRLS",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4366900/0a027f9a63a885a10b71cba062e21d202da3dfd5/header.jpg?t=1795812574",
@@ -1477082,7 +1477154,7 @@
             "Casual",
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "4664150": {
@@ -1480711,7 +1480783,7 @@
         "tags": [
             "RPG"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "4795100": {
@@ -1481117,7 +1481189,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639130/883ccc1b4d860b25189701d43fb8c6b325f6b1ef/header.jpg?t=1778498469",
         "added_date": "2026-10-08T03:42:32.221188+00:00",
-        "updated_date": "2026-12-24T05:01:35.807297+00:00"
+        "updated_date": "2026-12-29T01:43:43.939522+00:00"
     },
     {
         "appid": "4639520",
@@ -1485235,7 +1485307,7 @@
             "Casual",
             "Indie"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "4996410": {
@@ -1485810,7 +1485882,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778200/486b0f7b22892bebdf0a293fa83f675f48a5229f/header.jpg?t=1795075192",
         "added_date": "2026-12-28T19:15:55.792555+00:00",
-        "updated_date": "2026-12-28T19:15:55.792555+00:00"
+        "updated_date": "2026-12-29T01:43:43.939522+00:00"
     },
     {
         "appid": "4778330",
@@ -1485987,7 +1486059,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784510/894c18fd776040fe43523995d4122af0a0298a76/header.jpg?t=1793978164",
         "added_date": "2026-11-13T08:51:01.247846+00:00",
-        "updated_date": "2026-12-08T22:21:04.569370+00:00"
+        "updated_date": "2026-12-29T09:29:43.389944+00:00"
     },
     {
         "appid": "4785670",
@@ -1486537,7 +1486609,7 @@
         "name": "Heartbeat Impact",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809100/af383dcefeb5b0ed857ca07558c84884483222e8/header.jpg?t=1782033601",
@@ -1486752,7 +1486824,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/a1b16bae84c9daf9edbb37ccd87f1b6fb47a3c0c/header.jpg?t=1797475390",
         "added_date": "2026-12-24T03:16:56.968343+00:00",
-        "updated_date": "2026-12-24T03:16:56.968343+00:00"
+        "updated_date": "2026-12-29T02:55:14.193211+00:00"
     },
     {
         "appid": "4819300",
@@ -1487944,7 +1488016,7 @@
             "Utilities",
             "Game Development"
         ],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {
             "4948060": {
@@ -1489736,7 +1489808,7 @@
         "name": "My Lovely Nurse",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954240/c8d2a8dd2ee84878efd3929e7bd10c353d5b11b1/header.jpg?t=1792949351",
@@ -1491244,7 +1491316,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5065720/2c4581e0e68c15073ce6311efd0387805f384822/header.jpg?t=1789919752",
         "added_date": "2026-11-04T09:41:20.311669+00:00",
-        "updated_date": "2026-12-25T05:30:31.499084+00:00"
+        "updated_date": "2026-12-29T08:56:13.269331+00:00"
     },
     {
         "appid": "5066010",
@@ -1491327,7 +1491399,7 @@
         "name": "Milk Homestead",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5071950/db80c2660ca8d6c7682e9ca899754f004ce7ab84/header.jpg?t=1796602666",
@@ -1491419,7 +1491491,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/b12b0b5add858eba5e4913933ba82010934816d9/header.jpg?t=1794404526",
         "added_date": "2026-12-26T17:51:55.575873+00:00",
-        "updated_date": "2026-12-27T00:16:30.955369+00:00"
+        "updated_date": "2026-12-29T06:47:12.356636+00:00"
     },
     {
         "appid": "5080530",
@@ -1491601,7 +1491673,7 @@
         "name": "Genius Witch's Roper Ranch",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089270/b09c8e0f27bcda44850f2383671bc7326f9e5771/header.jpg?t=1796181312",
@@ -1491746,7 +1491818,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e685d2a2a8486df03dd001edf581a792597ff5a/header.jpg?t=1791896615",
         "added_date": "2026-12-13T15:53:23.325723+00:00",
-        "updated_date": "2026-12-28T09:15:55.311041+00:00"
+        "updated_date": "2026-12-29T06:47:12.356636+00:00"
     },
     {
         "appid": "5099380",
@@ -1493586,7 +1493658,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
         "added_date": "2026-12-18T01:41:22.429244+00:00",
-        "updated_date": "2026-12-28T07:29:24.814555+00:00"
+        "updated_date": "2026-12-29T09:13:13.333339+00:00"
     },
     {
         "appid": "5247390",
@@ -1493962,6 +1494034,21 @@
         "updated_date": "2026-12-26T07:46:56.893743+00:00"
     },
     {
+        "appid": "5299160",
+        "name": "Milf Puzzle",
+        "type": "game",
+        "tags": [
+            "Casual",
+            "Indie"
+        ],
+        "nsfw": true,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299160/b8e28a20b8d76a9c69af8c1f51a3e307f0721080/header.jpg?t=1792737493",
+        "added_date": "2026-12-29T13:40:12.607191+00:00",
+        "updated_date": "2026-12-29T13:40:12.607191+00:00"
+    },
+    {
         "appid": "5301110",
         "name": "Lust and Restitution",
         "type": "game",
@@ -1494257,7 +1494344,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343400/0b449eee06b3033ae8fa5f749261a3353759982f/header.jpg?t=1794512173",
         "added_date": "2026-11-13T02:46:11.809691+00:00",
-        "updated_date": "2026-12-26T06:37:41.650881+00:00"
+        "updated_date": "2026-12-29T09:29:43.389944+00:00"
     },
     {
         "appid": "5343650",
@@ -1494762,7 +1494849,7 @@
         "name": "Debriefed : Frontline Command",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460060/f27ec6d16176ffdc34d5968379b8e356c56f9cea/header.jpg?t=1797269073",
@@ -1494856,7 +1494943,7 @@
         "name": "Sinful States of America",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484900/7f9d4fd019343da39bdef7d80a62a8aa8052b699/header.jpg?t=1794486609",
@@ -1494873,14 +1494960,14 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/071ce51c0fd5cd68ef9b09c8abe68b09f3c116d7/header.jpg?t=1796090232",
         "added_date": "2026-12-21T17:12:17.986146+00:00",
-        "updated_date": "2026-12-27T02:13:01.383878+00:00"
+        "updated_date": "2026-12-29T06:47:12.356636+00:00"
     },
     {
         "appid": "5490700",
         "name": "Her Private Collection: Hentai Merge",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5490700/eea25fa554dcdf14f1c3d1ea91683e5942ebaa03/header.jpg?t=1794572976",
@@ -1494923,7 +1495010,7 @@
         "name": "AnthroBreeder : Monster Girl Harem",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5510740/86f9e89dc946188849a05bb4bcd860a0a33be8dd/header.jpg?t=1794863047",
@@ -1495018,7 +1495105,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/0fdb68401b79587dc916011359fa004a4e97f426/header.jpg?t=1797271287",
         "added_date": "2026-12-17T14:25:27.189806+00:00",
-        "updated_date": "2026-12-24T02:25:50.272590+00:00"
+        "updated_date": "2026-12-29T08:55:58.268080+00:00"
     },
     {
         "appid": "5537490",
@@ -1495049,7 +1495136,7 @@
         "name": "Hook Her Up",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556610/4fda14ddff3dbcf962b1976c0a6fa767bffbccc0/header.jpg?t=1796152320",
@@ -1495134,7 +1495221,7 @@
         "name": "Rizz The Goth Girl \ud83d\udda4\ud83d\udd1e",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578850/219319aa69262b6e1f958ba3604d7c7be4542df7/header.jpg?t=1797086936",
@@ -1495146,7 +1495233,7 @@
         "name": "Next Door Troubles",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580150/6f58e91c6923e404e3851f65696bcef44f2a38b8/header.jpg?t=1796675684",
@@ -1495167,7 +1495254,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589520/1ccbf518d8d5b1df15b5103c9ddb54ea6f134756/header.jpg?t=1797777138",
         "added_date": "2026-12-22T00:00:58.318034+00:00",
-        "updated_date": "2026-12-22T06:48:48.910495+00:00"
+        "updated_date": "2026-12-29T12:26:29.001379+00:00"
     },
     {
         "appid": "5596460",
@@ -1495201,7 +1495288,7 @@
         "name": "Lust Island Village : Horny Waifus",
         "type": "game",
         "tags": [],
-        "nsfw": false,
+        "nsfw": true,
         "drm": false,
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609010/4a95877a1d51c30d382ebc988441e131ce066dee/header.jpg?t=1797444714",
