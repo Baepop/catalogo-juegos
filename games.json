@@ -96473,7 +96473,7 @@
         "appid": "261550",
         "name": "Mount & Blade II: Bannerlord",
         "added_date": "2025-07-16T07:31:54.661502+00:00",
-        "updated_date": "2026-12-30T22:04:36.806597+00:00",
+        "updated_date": "2027-01-01T02:54:59.802611+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -271985,7 +271985,7 @@
         "appid": "495290",
         "name": "AccuRC 2",
         "added_date": "2025-06-27T02:33:06.416657+00:00",
-        "updated_date": "2026-03-14T23:48:49.330328+00:00",
+        "updated_date": "2027-01-01T02:20:14.656252+00:00",
         "type": "Game",
         "tags": [
             "Racing",
@@ -354390,7 +354390,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/622630/header.jpg?t=1754131217",
         "added_date": "2026-10-07T10:02:29.812742+00:00",
-        "updated_date": "2026-12-17T22:26:29.384119+00:00"
+        "updated_date": "2027-01-01T02:20:14.656252+00:00"
     },
     {
         "appid": "622650",
@@ -429751,7 +429751,7 @@
         "appid": "754500",
         "name": "Plutocracy",
         "added_date": "2025-10-30T11:29:31.090147+00:00",
-        "updated_date": "2026-12-24T22:21:34.281730+00:00",
+        "updated_date": "2027-01-01T01:45:29.447388+00:00",
         "type": "Game",
         "tags": [
             "Indie",
@@ -503582,7 +503582,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/877850/d57d50b0d51095ff9cc221126bd44d3ea50091ef/header.jpg?t=1758143591",
         "added_date": "2026-10-07T19:52:30.889553+00:00",
-        "updated_date": "2026-10-07T19:52:30.889553+00:00"
+        "updated_date": "2027-01-01T02:20:14.656252+00:00"
     },
     {
         "appid": "878000",
@@ -636150,7 +636150,7 @@
         "appid": "1149460",
         "name": "Icarus",
         "added_date": "2025-10-07T07:39:54.846295+00:00",
-        "updated_date": "2026-12-25T01:53:36.393323+00:00",
+        "updated_date": "2027-01-01T00:11:58.615568+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -764319,7 +764319,7 @@
         "appid": "1393600",
         "name": "Mount & Blade II: Bannerlord - Modding Kit",
         "added_date": "2025-06-27T02:32:13.854566+00:00",
-        "updated_date": "2026-11-16T05:16:09.142119+00:00",
+        "updated_date": "2026-12-31T23:57:58.544730+00:00",
         "type": "Tool",
         "tags": [],
         "nsfw": false,
@@ -875926,7 +875926,7 @@
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1674200/header.jpg",
         "added_date": "2026-04-19T14:31:56.406958+00:00",
-        "updated_date": "2026-12-31T12:10:10.693920+00:00"
+        "updated_date": "2027-01-01T00:35:58.750580+00:00"
     },
     {
         "appid": "1674440",
@@ -980936,6 +980936,18 @@
         "drm": false,
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1954740/header.jpg"
+    },
+    {
+        "appid": "1954830",
+        "name": "MILK ME DARLING",
+        "type": "game",
+        "tags": [],
+        "nsfw": true,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954830/header.jpg?t=1745979884",
+        "added_date": "2026-12-31T23:16:28.707384+00:00",
+        "updated_date": "2026-12-31T23:16:28.707384+00:00"
     },
     {
         "appid": "1954840",
@@ -1129142,7 +1129154,7 @@
         "appid": "2441700",
         "name": "UNDERDOGS",
         "added_date": "2025-08-16T18:50:04.929869+00:00",
-        "updated_date": "2026-12-25T10:39:02.604816+00:00",
+        "updated_date": "2027-01-01T02:20:14.656252+00:00",
         "type": "Game",
         "tags": [
             "Action",
@@ -1199671,7 +1199683,7 @@
         "appid": "2693710",
         "name": "HARDCODED",
         "added_date": "2025-09-28T14:36:04.648353+00:00",
-        "updated_date": "2025-09-28T14:36:04.648353+00:00",
+        "updated_date": "2026-12-31T23:17:28.218416+00:00",
         "type": "Game",
         "tags": [
             "Adventure",
@@ -1231376,7 +1231388,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2809660/9f9170300701215b32c602a7b90e0cf3da9e5482/header.jpg?t=1779973729",
         "added_date": "2026-05-31T14:48:56.001625+00:00",
-        "updated_date": "2026-06-04T10:31:10.745726+00:00"
+        "updated_date": "2026-12-31T23:17:28.218416+00:00"
     },
     {
         "appid": "2809790",
@@ -1329090,7 +1329102,7 @@
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3214610/header.jpg",
         "added_date": "2026-04-01T04:20:12.781377+00:00",
-        "updated_date": "2026-12-31T20:57:42.490371+00:00"
+        "updated_date": "2027-01-01T04:04:00.087400+00:00"
     },
     {
         "appid": "3214680",
@@ -1421927,7 +1421939,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/61607b65d95681ef02bae9bf79099bc6fe511b56/header.jpg?t=1784222200",
         "added_date": "2026-07-19T03:28:27.289148+00:00",
-        "updated_date": "2026-12-31T07:23:24.687312+00:00"
+        "updated_date": "2027-01-01T04:04:00.087400+00:00"
     },
     {
         "appid": "3808730",
@@ -1424880,7 +1424892,7 @@
         ],
         "nsfw": false,
         "added_date": "2025-12-24T04:04:50.274211+00:00",
-        "updated_date": "2026-10-30T20:54:10.004827+00:00",
+        "updated_date": "2026-12-31T23:17:28.218416+00:00",
         "drm": false,
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3829620/header.jpg"
@@ -1429507,7 +1429519,7 @@
         },
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3870330/f4af85dad2ec120eb22e2056d32f392fe10d04c8/header.jpg?t=1771568973",
         "added_date": "2026-09-04T04:04:54.993751+00:00",
-        "updated_date": "2026-10-30T20:57:56.702006+00:00"
+        "updated_date": "2026-12-31T23:57:58.544730+00:00"
     },
     {
         "appid": "3870580",
@@ -1434765,6 +1434777,22 @@
             }
         },
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3920610/header.jpg"
+    },
+    {
+        "appid": "3920740",
+        "name": "Busty Beast-Ear Airi's Hentai Escape",
+        "type": "game",
+        "tags": [
+            "Casual",
+            "Indie",
+            "RPG"
+        ],
+        "nsfw": true,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920740/893c13a1f5843e2aea7940fbccf35287f61d4775/header.jpg?t=1789632408",
+        "added_date": "2027-01-01T00:13:32.887534+00:00",
+        "updated_date": "2027-01-01T00:13:32.887534+00:00"
     },
     {
         "appid": "3920890",
@@ -1455228,7 +1455256,7 @@
         "dlc": {},
         "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/4149700/header.jpg",
         "added_date": "2026-04-28T11:50:06.387546+00:00",
-        "updated_date": "2026-11-12T10:47:39.512579+00:00"
+        "updated_date": "2027-01-01T04:04:00.087400+00:00"
     },
     {
         "appid": "4149960",
@@ -1469595,6 +1469623,20 @@
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4375760/67454321c09587e5688cfc7c5c4753dc14a79042/header.jpg?t=1784880033",
         "added_date": "2026-08-03T10:25:39.661473+00:00",
         "updated_date": "2026-08-03T10:25:39.661473+00:00"
+    },
+    {
+        "appid": "4375800",
+        "name": "Anna - Chapter 2",
+        "type": "game",
+        "tags": [
+            "Adventure"
+        ],
+        "nsfw": true,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4375800/f90152ded631c48a2089d3804f6a6c40e23537bd/header.jpg?t=1790367425",
+        "added_date": "2027-01-01T03:54:47.622741+00:00",
+        "updated_date": "2027-01-01T03:54:47.622741+00:00"
     },
     {
         "appid": "4376090",
@@ -1486554,7 +1486596,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4800590/94039969cff7fbabbb048e93bd5009c1948ca2ce/header.jpg?t=1783340377",
         "added_date": "2026-07-06T14:24:07.642154+00:00",
-        "updated_date": "2026-09-08T07:28:12.232847+00:00"
+        "updated_date": "2026-12-31T23:17:28.218416+00:00"
     },
     {
         "appid": "4801590",
@@ -1490789,6 +1490831,27 @@
         "updated_date": "2026-12-09T06:33:24.030578+00:00"
     },
     {
+        "appid": "5021880",
+        "name": "Alice in Wonderland: The Crown of Wishes",
+        "type": "game",
+        "tags": [
+            "Adventure",
+            "Casual",
+            "Indie"
+        ],
+        "nsfw": true,
+        "drm": false,
+        "dlc": {
+            "5111000": {
+                "name": "App 5111000",
+                "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/5111000/header.jpg"
+            }
+        },
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021880/4967a0cd131d10f2553e466f336ec33f07a26d0f/header.jpg?t=1787158869",
+        "added_date": "2026-12-31T23:16:26.601904+00:00",
+        "updated_date": "2026-12-31T23:16:26.601904+00:00"
+    },
+    {
         "appid": "5023090",
         "name": "Bouncing Body Bits",
         "type": "game",
@@ -1491949,7 +1492012,7 @@
         "dlc": {},
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e685d2a2a8486df03dd001edf581a792597ff5a/header.jpg?t=1791896615",
         "added_date": "2026-12-13T15:53:23.325723+00:00",
-        "updated_date": "2026-12-30T02:12:47.604380+00:00"
+        "updated_date": "2027-01-01T00:35:58.750580+00:00"
     },
     {
         "appid": "5099380",
@@ -1492178,6 +1492241,24 @@
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117090/94452ae7ce4ea0b1faaea1790c1e7588c7045de9/header.jpg?t=1791050842",
         "added_date": "2026-11-01T00:58:55.136955+00:00",
         "updated_date": "2026-12-25T05:30:31.499084+00:00"
+    },
+    {
+        "appid": "5117550",
+        "name": "Fart Together",
+        "type": "game",
+        "tags": [
+            "Action",
+            "Adventure",
+            "Casual",
+            "Indie",
+            "Racing"
+        ],
+        "nsfw": false,
+        "drm": false,
+        "dlc": {},
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/c66187f3c4e60f8b6337bac7a0e35fe4a53c57a0/header.jpg?t=1797362920",
+        "added_date": "2026-12-31T23:48:52.315789+00:00",
+        "updated_date": "2026-12-31T23:48:52.315789+00:00"
     },
     {
         "appid": "5118370",
@@ -1492413,7 +1492494,7 @@
         "dlc": [],
         "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127370/2337f8b06c1e990fef49d00c3e20cdfb0a8430ae/header.jpg?t=1792194392",
         "added_date": "2026-10-20T07:29:55.489490+00:00",
-        "updated_date": "2026-11-25T19:35:01.058536+00:00"
+        "updated_date": "2027-01-01T00:35:58.750580+00:00"
     },
     {
         "appid": "5129240",
